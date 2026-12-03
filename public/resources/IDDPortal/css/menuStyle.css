@@ -1,0 +1,664 @@
+@font-face {
+	font-family:'Open Sans Light';
+	src:url("../../../fonts/OpenSans-Light-webfont.804037562eab.eot?#iefix") format('embedded-opentype'),url("../../../fonts/OpenSans-Light-webfont.1c8075cacedb.woff") format('woff'),url("../../../fonts/OpenSans-Light-webfont.ecb4572a5e47.ttf") format('truetype');
+	font-weight:normal;
+	font-style:normal
+}
+@font-face {
+	font-family:'Open Sans Light';
+	src:url("../../../fonts/OpenSans-Semibold-webfont.0ea045029306.eot?#iefix") format('embedded-opentype'),url("../../../fonts/OpenSans-Semibold-webfont.26755c681f8f.woff") format('woff'),url("../../../fonts/OpenSans-Semibold-webfont.b5a0ae86dca8.ttf") format('truetype');
+	font-weight:bold;
+	font-style:normal
+}
+@font-face {
+	font-family:'Open Sans Light';
+	src:url("../../../fonts/OpenSans-LightItalic-webfont.6725fc490942.eot?#iefix") format('embedded-opentype'),url("../../../fonts/OpenSans-LightItalic-webfont.3d46a6efa1ad.woff") format('woff'),url("../fonts/OpenSans-LightItalic-webfont.26f1e68dfbd8.ttf") format('truetype');
+	font-weight:normal;
+	font-style:italic
+}
+@font-face {
+	font-family:'Open Sans';
+	src:url("../../../fonts/OpenSans-Regular-webfont.83efe33660ab.eot?#iefix") format('embedded-opentype'),url("../../../fonts/OpenSans-Regular-webfont.2696e36f12c5.woff") format('woff'),url("../../../fonts/OpenSans-Regular-webfont.3cbf4d3ed22e.ttf") format('truetype');
+	font-weight:normal;
+	font-style:normal
+}
+@font-face {
+	font-family:'Open Sans';
+	src:url("../../../fonts//OpenSans-Bold-webfont.7ae9b8ba7886.eot?#iefix") format('embedded-opentype'),url("../../../fonts/OpenSans-Bold-webfont.b9dc2e7aefec.woff") format('woff'),url("../../../fonts/OpenSans-Bold-webfont.5a100916f94b.ttf") format('truetype');
+	font-weight:bold;
+	font-style:normal
+}
+@font-face {
+	font-family:'Open Sans';
+	src:url("../../../fonts/OpenSans-Italic-webfont.e487b7cb0725.eot?#iefix") format('embedded-opentype'),url("../../../fonts/OpenSans-Italic-webfont.fdc3518c128e.woff") format('woff'),url("../../../fonts/OpenSans-Italic-webfont.9b30f13428e1.ttf") format('truetype');
+	font-weight:normal;
+	font-style:italic
+}
+
+
+.selector {
+  position: absolute;
+  left: 60%;
+  top: 50%;
+  width: 140px;
+  height: 140px;
+  margin-top: -70px;
+  margin-left: -70px;
+}
+
+.selector, .selector button {
+  /*font-family: 'Oswald', sans-serif;*/
+  font-weight: 300;
+}
+
+.selector button {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  background: #428bca;
+  border-radius: 50%;
+  border: 0;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.1);
+  transition: all .1s;
+}
+
+.selector button:hover {
+  background: #3071a9;
+}
+
+.selector button:focus {
+  outline: none;
+}
+
+.selector ul {
+  position: absolute;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  top: -20px;
+  right: -20px;
+  bottom: -20px;
+  left: -20px;
+}
+
+.selector li {
+  position: absolute;
+  width: 0;
+  height: 100%;
+  margin: 0 50%;
+  -webkit-transform: rotate(-360deg);
+  transition: all 0.8s ease-in-out;
+}
+
+.selector li input {
+  display: none;
+}
+
+.selector li input + label {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  width: 0;
+  height: 0;
+  line-height: 1px;
+  margin-left: 0;
+  background: #fff;
+  color:#000;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 1px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: none;
+  transition: all 0.8s ease-in-out, color 0.1s, background 0.1s;
+}
+
+.selector li input + label:hover {
+  background: #f0f0f0;
+}
+
+.selector li input:checked + label {
+  background: #5cb85c;
+  color: white;
+}
+
+.selector li input:checked + label:hover {
+  background: #449d44;
+}
+
+.selector.open li input + label {
+  width: 80px;
+  height: 80px;
+  line-height: 80px;
+  margin-left: -40px;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.1);
+  font-size: 12px;
+}
+
+#mainnav{
+	position:relative;
+	width:735px;
+	height:150px;
+	margin:5% auto;
+	overflow:hidden;
+}
+#mainnav ul{
+	margin:0px;
+	padding:0px;
+	list-style:none;
+}
+#mainnav ul li{
+	margin:10px;
+	border-radius:80px;
+	height:110px;
+	width:110px;
+	display:inline-block;
+	overflow:hidden;
+	
+	
+	/*-webkit-box-shadow: 7px 7px 5px 0px rgba(0,0,0,1);
+	-moz-box-shadow: 7px 7px 5px 0px rgba(0,0,0,1);
+	box-shadow: 7px 7px 5px 0px rgba(0,0,0,1);*/
+	padding-top:100px;
+	overflow:hidden;
+}
+#mainnav ul li a{
+	font-family: "Open Sans",X-LocaleSpecific,sans-serif;
+	font-size:1.43rem;
+	display:block;
+	text-align:center;
+	margin-top:-100px;
+	width:110px;
+	height:140px;
+	position:absolute;
+	z-index:300;
+	padding-top:120px;
+	color:#161919;
+	overflow:hidden;
+	color:#333;
+}
+
+.top_title{
+	position:relative;
+	top:-100px;
+	background:url(../pics/top_head_icons.png) no-repeat;
+	background-style:cover;
+	padding:20px;
+	font-family: "Open Sans",X-LocaleSpecific,sans-serif;
+	text-indent:55px;
+	color:#fff;
+	font-size:1.2rem;	
+	width:200px;
+	height:100px;
+	margin:0px auto;
+	z-index:2000;
+	text-align:center;
+-webkit-box-shadow: inset 0px 13px 8px -7px rgba(0,0,0,0.24);
+-moz-box-shadow: inset 0px 13px 8px -7px rgba(0,0,0,0.24);
+box-shadow: inset 0px 13px 8px -7px rgba(0,0,0,0.24);
+-webkit-animation:fadeInDown 1s 1.5s;
+  -moz-animation:fadeInDown 1s 1.5s;
+  -o-animation:fadeInDown 1s 1.5s;
+  animation:fadeInDown 1s 1.5s;
+   animation-fill-mode: forwards;
+
+}
+
+.main_title [name^='title']:checked ~ .mainheader .top_title {
+  content: '<';
+  background:#0f0;
+}
+
+
+#mainHeader{
+	position:absolute;
+	width:100%;
+	left:0px;
+	top:0px;
+	height:100px;
+	background-color:transpatent;
+	background:rgba(205, 214, 227, 0.7);
+	background-repeat: no-repeat;
+	background-position: 0px 0px, 0px 0px;
+	transition: #000 0.2s ease 0s;
+	box-shadow: 0px 2px 8px rgba(2, 125, 221, 0.5);
+	z-index:1000;
+	min-height:50px;
+}
+.omdlogo{
+	float:left;
+	margin-left:10px;
+	display:inline-block;
+	width:70px;
+	max-width:10%;
+	min-width:90px;
+	background:url(../pics/favicon_big.png) center no-repeat;
+	background-size:70%;
+	height:100%;
+}
+.subtitle{
+	float:left;
+	display:inline-block;
+	background:url(../pics/ldp.png) left no-repeat;
+	width:25%;
+	height:100%;
+	min-width:120px;
+	max-width:400px;
+	background-size:100%;
+}
+.cvglogo{
+		position:absolute;
+		width:20%;
+		min-height:100%;
+		right:0px;
+		top:0px;
+		background:url(../pics/CVG_logo-Teambook.svg) right  -45px no-repeat;
+		background-size:75%;
+}
+
+
+@media (min-width:841px) and (max-width:950px){
+	#mainHeader{
+	position:absolute;
+	width:100%;
+	left:0px;
+	top:0px;
+	height:10%;
+	background-color:transpatent;
+	background-image:linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)), linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));
+	background-repeat: no-repeat;
+	background-position: 0px 0px, 0px 0px;
+	transition: #000 0.2s ease 0s;
+	
+	z-index:1000;
+}
+
+.omdlogo{
+	float:left;
+	margin-left:10px;
+	display:inline-block;
+	width:20%;
+	background:url(../pics/favicon_big.png) center no-repeat;
+	background-size:80%;
+	height:100%;
+}
+.subtitle{
+	float:left;
+	display:inline-block;
+	background:url(../pics/ldp.png) left no-repeat;
+	width:25%;
+	height:100%;
+	min-width:140px;
+	max-width:400px;
+	background-size:80%;
+}
+
+	
+}
+
+@media only screen and (-webkit-min-device-pixel-ratio:2),only screen and (min-resolution:192dpi){
+	
+}
+
+@media (max-width:1023px){
+	#mainHeader{
+	position:absolute;
+	width:100%;
+	left:0px;
+	top:0px;
+	height:10%;
+	background-color:transpatent;
+	background-image:linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)), linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));
+	background-repeat: no-repeat;
+	background-position: 0px 0px, 0px 0px;
+	transition: #000 0.2s ease 0s;
+	
+	z-index:1000;
+	min-height:20px;
+}
+
+.omdlogo{
+	float:left;
+	margin-left:10px;
+	display:inline-block;
+	width:20%;
+	background:url(../pics/favicon.png) center no-repeat;
+	background-size:90%;
+	height:100%;
+}
+.subtitle{
+	float:left;
+	display:inline-block;
+	background:url(../pics/ldp.png) left no-repeat;
+	width:30%;
+	height:100%;
+	min-width:150px;
+	max-width:400px;
+	background-size:100%;
+}
+
+	
+}
+
+@media (min-width:768px) and (max-height:1024px){
+	
+	#mainHeader{
+	position:absolute;
+	width:100%;
+	left:0px;
+	top:0px;
+	height:90px;
+	background-color:transpatent;
+	background-image:linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)), linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));
+	background-repeat: no-repeat;
+	background-position: 0px 0px, 0px 0px;
+	transition: #000 0.2s ease 0s;
+	
+	z-index:1000;
+	min-height:20px;
+}
+
+.omdlogo{
+	float:left;
+	margin-left:10px;
+	display:inline-block;
+	width:20%;
+	background:url(../pics/favicon_big.png) center no-repeat;
+	background-size:90%;
+	height:100%;
+}
+.subtitle{
+	float:left;
+	display:inline-block;
+	background:url(../pics/ldp.png) left no-repeat;
+	width:30%;
+	height:100%;
+	min-width:150px;
+	max-width:400px;
+	background-size:100%;
+}
+
+
+
+	
+}
+
+@media (min-width:841px) and (max-width:1500px){
+#mainHeader{
+	position:absolute;
+	width:100%;
+	left:0px;
+	top:0px;
+	height:70px;
+	background-color:transpatent;
+	background-image:linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)), linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));
+	background-repeat: no-repeat;
+	background-position: 0px 0px, 0px 0px;
+	transition: #000 0.2s ease 0s;
+	
+	z-index:1000;
+	min-height:50px;
+}
+
+.omdlogo{
+	float:left;
+	margin-left:0px;
+	display:inline-block;
+	background:url(../pics/favicon_big.png) right no-repeat;
+	background-size:55%;
+	height:100%;
+}
+.subtitle{
+	float:left;
+	display:inline-block;
+	background:url(../pics/ldp.png) left no-repeat;
+	width:30%;
+	height:100%;
+	min-width:140px;
+	max-width:400px;
+	background-size:50%;
+}
+
+
+	
+}
+
+@media (max-width:1920px) and (max-height:1220px){
+#mainHeader{
+	position:absolute;
+	width:100%;
+	left:0px;
+	top:0px;
+	height:7%;
+	background-color:transpatent;
+	background-image:linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)), linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));
+	background-repeat: no-repeat;
+	background-position: 0px 0px, 0px 0px;
+	transition: #000 0.2s ease 0s;
+	
+	z-index:1000;
+}
+
+.omdlogo{
+	float:left;
+	margin-left:10px;
+	display:inline-block;
+	width:50px;
+	background:url(../pics/favicon_big.png) center no-repeat;
+	background-size:60%;
+	height:100%;
+}
+.subtitle{
+	float:left;
+	display:inline-block;
+	background:url(../pics/ldp.png) left no-repeat;
+	width:30%;
+	height:100%;
+	background-size:60%;
+}
+
+	
+}
+
+@media (max-width:1920px) and (max-height:768px){
+#mainHeader{
+	position:absolute;
+	width:100%;
+	height:65px;
+	background-color:transpatent;
+	background-image:linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)), linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));
+	background-repeat: no-repeat;
+	background-position: 0px 0px, 0px 0px;
+	transition: #000 0.2s ease 0s;
+	
+	z-index:1000;
+}
+
+.omdlogo{
+	float:left;
+	margin-left:10px;
+	display:inline-block;
+	width:50px;
+	background:url(../pics/favicon_big.png) center no-repeat;
+	background-size:60%;
+	height:100%;
+}
+.subtitle{
+	float:left;
+	display:inline-block;
+	background:url(../pics/ldp.png) left no-repeat;
+	width:250px;
+	height:100%;
+	background-size:80%;
+}
+
+}
+
+
+
+@media (min-width:601px) and (max-width:840px){
+	.subtitle{
+	float:left;
+	display:inline-block;
+	background:url(../pics/ldp.png) left no-repeat;
+	width:20%;
+	height:100%;
+	min-width:90px;
+	max-width:400px;
+	background-size:100%;
+}
+}
+
+
+
+@media (max-height:400px){
+	
+	#mainHeader{
+	position:absolute;
+	width:100%;
+	left:0px;
+	top:0px;
+	height:50px;
+	background-color:transpatent;
+	background-image:linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)), linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));
+	background-repeat: no-repeat;
+	background-position: 0px 0px, 0px 0px;
+	transition: #000 0.2s ease 0s;
+	
+	z-index:1000;
+}
+
+.omdlogo{
+	float:left;
+	margin-left:2px;
+	display:inline-block;
+	background:url(../pics/favicon_big.png) right no-repeat;
+	background-size:50px;
+	width:50px;
+	height:100%;
+}
+.subtitle{
+	float:left;
+	display:inline-block;
+	background:url(../pics/ldp.png) left no-repeat;
+	height:100%;
+	background-size:100px;
+}
+
+}
+
+@media all and (-ms-high-contrast:none){
+	
+}
+
+.stuck{
+	width:100%;
+	position:fixed;
+	z-index:1000;
+	transform: translateY(-124px);
+	background: none repeat scroll 0% 0% rgba(255, 255, 255, 0.97);
+	box-shadow: 0px 1px 3px rgba(50, 50, 50, 0.4);
+	top:0px;
+}
+
+
+#target{
+	position:relative;
+	height:1px;
+	width:100%;
+	top:200px;
+	z-index:1000;
+}
+
+#htop{
+	position:absolute;
+	top:5px;
+	height:1px;
+	width:100%;
+	background:#00f;
+}
+
+
+@keyframes slideDown {
+	0% {
+		transform: translateY(-50px);
+	}
+	
+	50% {
+		transform: translateY(0px);
+	}			
+}
+
+@keyframes slideUp {
+	0% {
+		transform: translateY(0px);
+	}
+	
+	50% {
+		transform: translateY(-50px);
+	}			
+}
+
+.mainlogoAni{
+	transition: transform 0.8s ease 0s;
+	position:absolute;
+	top:110px;
+	animation-name: slideDown;
+	-webkit-animation-name: slideDown;
+	animation-duration: 1s;	
+	-webkit-animation-duration: 1s;
+	animation-timing-function: ease;	
+	-webkit-animation-timing-function: ease;
+	visibility: visible !important;
+	 animation-iteration-count: 1;
+	 overflow:hidden;	
+}
+
+.mainlogoAni2{
+	transition: transform 0.8s ease 0s;
+	position:absolute;
+	animation-name: slideUp;
+	-webkit-animation-name: slideUp;
+	animation-duration: 1s;	
+	-webkit-animation-duration: 1s;
+	animation-timing-function: ease;	
+	-webkit-animation-timing-function: ease;
+	visibility: visible !important;
+	 animation-iteration-count: 1;
+	 overflow:hidden;	
+}
+
+
+@-webkit-keyframes fadeInDown {
+  from {
+    opacity: 0;
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+  }
+
+  to {
+    opacity: 1;
+     -webkit-transform: translate3d(0, 100%, 0);
+    transform: translate3d(0,100%, 0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+  }
+
+  to {
+    opacity: 1;
+     -webkit-transform: translate3d(0, 100%, 0);
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+

@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Welcome to XYZ</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+<link rel="stylesheet" href="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.css">
+<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+<script src="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+<!--<link rel="stylesheet" type="text/css" href="../css/bootstrap.css" media="all" /> -->
+<link rel="stylesheet" type="text/css" href="../css/style.css" media="all" />
+	<script>
+	function getController(){
+		if(window.opener){
+				return window.opener.parent.frames.LEVController;
+			}else{
+				return parent.parent.frames.LEVController;
+			}
+		}
+
+	function nextSCO(){
+		getController().nextSCO();
+	}
+
+	function previousSCO(){
+		getController().previousSCO();
+	}
+	function openOutLine(){
+		getController().openOutLine();
+	}
+
+
+</script>
+</head>
+
+<body>
+	<div class="page-wrap" id="page-wrap">
+		<div class="container rounded h-100">
+			<h4 class="header">If you have any questions, please...</h4>
+			<!-- Stack the columns on mobile by making one full-width and the other half-width -->
+			<div class="row m-3 mb-0 h-100">
+			  	<div class="col-12 bg-convergys align-self-center mb-2">
+					<ul class=""> <!-- Parent of all animated text to use hide class and all child item should provide id i.e a1, a2, a3... -->
+				<li>Contact the Legal Department:
+					<ul>
+						<li>Maria Elena Gil (EMEA): <a href="mailto:mariaelena.gil@convergys.com">mariaelena.gil@convergys.com</a> or 34-659-05-78-24</li>
+						<li>Dean Howell (all other regions): <a href="mailto:dean.howell@convergys.com">dean.howell@convergys.com</a> or 972-454-8694</li>
+						
+					</ul>
+				
+				</li><br/>
+				<li>Contact the Compliance Office: <a href="mailto:corporate.compliance@convergys.com">(corporate.compliance@convergys.com)</a>        
+					<ul>
+						<li>Paula Gearin: <a href="mailto:paula.gearin@convergys.com">paula.gearin@convergys.com</a> or 913-393-5183</li>
+						<li>Geoffrey W. Brown: <a href="mailto:geoffrey.brown@convergys.com">geoffrey.brown@convergys.com</a> or 513-723-7286</li>
+						
+					</ul>
+						</li>
+					</ul>
+				</div>
+				
+			</div>
+		</div>					
+	</div>	
+		
+	<!-- Footer comes here -->
+	<div class="footer">
+		<audio controls id="player" autoplay>
+			<source src="../audio/Slide22.mp3" type="audio/mpeg">
+		</audio>
+		<div class="footerclass">
+			<iframe src="footer.html" frameborder="0" scrolling="no" width="100%" height="100%" id="footerText"></iframe>
+		</div>
+	</div>
+	
+	<!-- Time display div for animation -->
+	<div id="time"></div><br/><div id="result"></div>
+	<script>
+	$(function(){
+		  $("#page-wrap").on( "swipeleft", swipeleftHandler );
+		  $("#page-wrap").on( "swiperight", swiperightHandler );
+		 function swipeleftHandler( event ){
+			  setTimeout(function() {
+						nextSCO();
+			 },100);
+			 }
+			function swiperightHandler( event ){
+				 setTimeout(function() {
+						previousSCO();
+				},100);
+				
+				
+			}
+	
+			$("#page-wrap").bind( "taphold", tapholdHandler );
+			function tapholdHandler(event){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === true){
+				   	openOutLine();
+				   }
+			}
+			
+			$("#page-wrap").bind( "tap", tapHandler );
+			function tapHandler( event ){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === false){
+				   	openOutLine();
+				   }							
+			}
+			
+		});
+		
+	</script>
+	
+	
+</body>
+</html>

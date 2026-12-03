@@ -1,0 +1,118 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Welcome to XYZ</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+<link rel="stylesheet" href="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.css">
+<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+<script src="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+<!--<link rel="stylesheet" type="text/css" href="../css/bootstrap.css" media="all" /> -->
+<link rel="stylesheet" type="text/css" href="../css/style.css" media="all" />
+	<script>
+	function getController(){
+		if(window.opener){
+				return window.opener.parent.frames.LEVController;
+			}else{
+				return parent.parent.frames.LEVController;
+			}
+		}
+
+	function nextSCO(){
+		getController().nextSCO();
+	}
+
+	function previousSCO(){
+		getController().previousSCO();
+	}
+	function openOutLine(){
+		getController().openOutLine();
+	}
+
+</script>
+	<style>
+ul{
+background:url(../images/redflag.png)no-repeat center;
+}
+ul{
+background:url(../images/redflag.png)no-repeat center;
+}
+</style>
+</head>
+
+<body>
+	<div class="page-wrap" id="page-wrap">
+		<div class="container rounded h-100">
+			<h4 class="header">Promotional Expenditures</h4>
+			<!-- Stack the columns on mobile by making one full-width and the other half-width -->
+			<div class="row m-3 mb-0 h-100">
+			  	<div class="col-12 bg-convergys align-self-center mb-2">
+					<p style="width:100%; background:#538fbe; color:#fff; text-align:left; font-size:16px; padding:10px; border-radius: 5px"><b>PROMOTIONAL EXPENDITURES: Expenditures made on behalf of government officials while promoting XYZ products and services</b></p>
+					<p>The following expenditures must be pre-approved by the Compliance Office:</p>
+
+					<ul> <!-- Parent of all animated text to use hide class and all child item should provide id i.e a1, a2, a3... -->
+
+						<li id="a1"><b>All promotional expenditures related to travel made on behalf of government officials</b><br/><i>Example:</i> You want to invite government officials from India to visit the XYZ headquarters for a tour and to meet with senior management. Before making any accommodations, you must first consult with the Compliance Office to receive approval and to help arrange for payment of reasonable travel, lodging, and other approved expenses for the government officials.</li>
+
+						<li id="a2"><b>Non-travel-related promotional expenditures greater than 100 U.S. dollars per government official per event, or greater than 400 U.S. dollars in aggregate for the same government official per calendar year</b><br/><i>Example:</i> Next week, you will be in the Philippines to meet with a government official to determine if XYZ can provide agent call center services to answer customer care inquires about a new public utility. During this trip, you wish to take this official to a local outing for entertainment and dinner to discuss this opportunity. You have determined that the event will cost close to 200 U.S. dollars. Because the amount of the event exceeds the threshold of 100 U.S. dollars, you must obtain pre-approval from the Compliance Office for this proposal before you can take the Philippines official to such an outing.</li>
+
+						<li id="a3"><b>Gifts to government officials</b><br/>Example: You are preparing for your trip to China to meet with a government official to finalize a contract with the local administration. You would like to exchange gifts representing the local culture with the Chinese official because you understand it is a custom to do so when meeting with an official for the first time. Even though this is customary, you must obtain approval from the Compliance Office prior to bringing a gift, such as a XYZ promotional item, to this Chinese official.</li>
+					</ul>
+					<p><i>A copy of the approval form for certain promotional expenses and gifts is attached to the Anti-Corruption Policy Guidelines. Individuals may also obtain a copy of the approval form by contacting the Compliance Office. Please send requests for pre-approval to the Compliance Office.</i></p>
+				</div>
+				
+			</div>
+		</div>					
+	</div>	
+		
+	<!-- Footer comes here -->
+	<div class="footer">
+		<audio controls id="player" autoplay>
+			<source src="../audio/Slide19.mp3" type="audio/mpeg">
+		</audio>
+		<div class="footerclass">
+			<iframe src="footer.html" frameborder="0" scrolling="no" width="100%" height="100%" id="footerText"></iframe>
+		</div>
+	</div>
+	
+	<!-- Time display div for animation -->
+	<div id="time"></div><br/><div id="result"></div>
+	<script>
+	$(function(){
+		  $("#page-wrap").on( "swipeleft", swipeleftHandler );
+		  $("#page-wrap").on( "swiperight", swiperightHandler );
+		 function swipeleftHandler( event ){
+			  setTimeout(function() {
+						nextSCO();
+			 },100);
+			 }
+			function swiperightHandler( event ){
+				 setTimeout(function() {
+						previousSCO();
+				},100);
+				
+				
+			}
+	
+			$("#page-wrap").bind( "taphold", tapholdHandler );
+			function tapholdHandler(event){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === true){
+				   	openOutLine();
+				   }
+			}
+			
+			$("#page-wrap").bind( "tap", tapHandler );
+			function tapHandler( event ){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === false){
+				   	openOutLine();
+				   }							
+			}
+			
+		});
+		
+	</script>
+	
+	
+</body>
+</html>

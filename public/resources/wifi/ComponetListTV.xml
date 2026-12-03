@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<Sim>
+	<!-- Agent Sims Steps -->
+	<SimStep>
+		
+		<!-- 1 -->
+		<Step id="page01" path="Slides\Slide01.swf" x="0" y ="0" isScorable="0"/>
+		<!-- 2 -->
+		<Step id="page02" path="Slides\Slide02.swf" x="0" y ="0" isScorable="0"/>
+		<!-- 3 -->
+		<Step id="page03" path="Slides\Slide03.swf" x="0" y ="0" isScorable="0"/>
+		<!-- 4 -->
+		<Step id="page04" path="Slides\Slide04.swf" x="0" y ="0" isScorable="0"/>
+		<!-- 5 -->
+		<Step id="page05" path="Slides\Slide05.swf" x="0" y ="0" isScorable="0"/>
+		<!-- 6 -->
+		<Step id="page06" path="Slides\Slide06.swf" x="0" y ="0" isScorable="0"/>
+		<!-- 7 -->
+		<Step id="page07" path="Slides\Slide07.swf" x="0" y ="0" isScorable="0"/>
+		
+
+	</SimStep>
+</Sim>

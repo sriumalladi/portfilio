@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<Data>
+	<!-- Resources -->
+	<Resources>
+		<!-- Shell / Navigation Data -->
+		<Resource id="GBLActivityList" type="XML" path="Data\GBLActivityList.xml" />
+		<!-- Tech Assessment -->
+		<Resource id="TechAsmtData" type="XML" path="Data\TechAssessmentData.xml" />
+	</Resources>
+</Data>

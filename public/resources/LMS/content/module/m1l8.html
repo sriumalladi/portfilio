@@ -1,0 +1,177 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Welcome to XYZ</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+<link rel="stylesheet" href="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.css">
+<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+<script src="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+<!--<link rel="stylesheet" type="text/css" href="../css/bootstrap.css" media="all" /> -->
+<link rel="stylesheet" type="text/css" href="../css/style.css" media="all" />
+<style>
+	table{
+		width: 100%;
+	}
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    background-color: #538fbe;
+    padding: 20px 30px;
+    font-size: 80%;
+    border: 1px solid #2d6898;
+	margin:10px;
+	width:90%;
+	text-align:center;
+	border-radius: 5px;
+	cursor:default;
+}
+.hline{
+	background-color:#538fbe;
+	width:5px;
+	height:100%;
+}
+.cont{
+	vertical-align: top;
+	width: 160%;
+	padding-left: 10px;
+	font-size: 15px;
+}
+</style>
+	<script>
+	function getController(){
+		if(window.opener){
+				return window.opener.parent.frames.LEVController;
+			}else{
+				return parent.parent.frames.LEVController;
+			}
+		}
+
+	function nextSCO(){
+		getController().nextSCO();
+	}
+
+	function previousSCO(){
+		getController().previousSCO();
+	}
+		function openOutLine(){
+		getController().openOutLine();
+	}
+
+</script>
+	
+</head>
+
+<body>
+	<div class="page-wrap" id="page-wrap">
+		<div class="container rounded h-100">
+			<h4 class="header">Policy Highlights</h4>
+			<!-- Stack the columns on mobile by making one full-width and the other half-width -->
+			<div class="row m-3 mb-0 h-100">
+			  	<div class="col-12 bg-XYZ align-self-center mb-2">
+					<table cellpadding="0" cellspacing="0" border="0" width="100%">
+						<tr>
+							<td class="btn">MANDATORY DUE DILIGENCE</td>
+							<td rowspan="6" class="hline">&nbsp;</td>
+							<td class="cont"><p>Used when engaging with third parties involved in:
+							<ul>
+								<li>XYZ business development efforts</li>
+								<li>Interactions with government officials on behalf of XYZ</li>
+							</ul>
+						</p></td>
+						</tr>
+						<tr>
+							<td class="btn">RECORDKEEPING</td>
+							<td class="cont"><p>Used to:
+							<ul>
+								<li>Create and maintain accurate details of expenses and payments</li>
+								<li>Submit expense reports for proper pre-approval and authorization</li>
+							</ul>
+						</p></td>
+						</tr>
+						<tr>
+							<td class="btn">FCPA WARRANTY LANGUAGE</td>
+							<td class="cont"><br/><p>Included in all contracts with covered third parties</p>
+						  </td>
+						</tr>
+						<tr>
+							<td class="btn">PRE-APPROVAL</td>
+							<td class="cont"><br/><p>Used by the XYZ Compliance Office for gifts and certain promotional expenditures</p></td>
+						</tr>
+						<tr>
+							<td class="btn">PROHIBITION</td>
+							<td class="cont"><br/><p>Used to prohibit facilitation payments</p></td>
+						</tr>
+						<tr>
+							<td class="btn">OTHER</td>
+							<td class="cont"><p>Can include:
+							<ul>
+								<li>Financial Due Diligence for a merger, acquisition, or JV</li>
+								<li>Political Contributions subject to XYZ policies</li>
+								<li>Charitable Contributions subject to XYZ policies</li>
+							</ul>
+						</p></td>
+						</tr>
+					</table>
+				</div>
+				
+			</div>
+		</div>					
+	</div>	
+		
+	<!-- Footer comes here -->
+	<div class="footer">
+		<audio controls id="player" autoplay>
+			<source src="../audio/Slide08.mp3" type="audio/mpeg">
+		</audio>
+		<div class="footerclass">
+			<iframe src="footer.html" frameborder="0" scrolling="no" width="100%" height="100%" id="footerText"></iframe>
+		</div>
+	</div>
+	
+	<!-- Time display div for animation -->
+	<div id="time"></div><br/><div id="result"></div>
+	<script>
+	
+		
+		
+	$(function(){
+		  $("#page-wrap").on( "swipeleft", swipeleftHandler );
+		  $("#page-wrap").on( "swiperight", swiperightHandler );
+		 function swipeleftHandler( event ){
+			  setTimeout(function() {
+						nextSCO();
+			 },100);
+			 }
+			function swiperightHandler( event ){
+				 setTimeout(function() {
+						previousSCO();
+				},100);
+				
+				
+			}
+	
+			$("#page-wrap").bind( "taphold", tapholdHandler );
+			function tapholdHandler(event){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === true){
+				   	openOutLine();
+				   }
+			}
+			
+			$("#page-wrap").bind( "tap", tapHandler );
+			function tapHandler( event ){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === false){
+				   	openOutLine();
+				   }							
+			}
+			
+		});
+		
+	</script>
+	
+	
+</body>
+</html>

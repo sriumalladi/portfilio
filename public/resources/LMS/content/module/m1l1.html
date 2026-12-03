@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Welcome to XYZ</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+<link rel="stylesheet" href="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.css">
+<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+<!--<script src="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+<link rel="stylesheet" type="text/css" href="../css/bootstrap.css" media="all" /> -->
+<link rel="stylesheet" type="text/css" href="../css/style.css" media="all" />
+<script>
+function getController(){
+if(window.opener){
+	return window.opener.parent.frames.LEVController;
+}else{
+	return parent.parent.frames.LEVController;
+}
+}
+
+function nextSCO(){
+	getController().nextSCO();
+}
+	
+function previousSCO(){
+	getController().previousSCO();
+	//alert("Swipe Right");
+}
+function updateOutline(){
+	getController().updateOutline();
+	//alert("Swipe Right");
+}
+	
+
+	
+</script>
+</head>
+
+<body>
+	
+		<div class="page-wrap" id="page-wrap">		
+			<div class="container-fluid h-100 bg-dark position-fixed">			 
+				 <div class="welcome rounded-bottom h-100 border-dark" id="swipe">					
+					 <div style="margin: 0px auto;" class="text-center align-self-center"><h1>Welcome to<br/>2018 XYZ Anti-Corruption Policy Training</h1></div>						
+				</div>	
+			</div>	
+		</div>
+		
+	<!-- Footer comes here -->
+	<div class="footer">
+		<audio controls id="player" class="invisible">
+			<source type="audio/mpeg">
+		</audio>
+		<div class="footerclass">
+			<iframe src="footer.html" frameborder="0" scrolling="no" width="100%" height="100%" id="footerText"></iframe>
+		</div>
+	</div>
+	
+	<!-- Time display div for animation -->
+	<div id="time"></div><br/><div id="result"></div>
+	
+	
+	
+	
+	<script>
+		$(function(){
+		  $( document ).on( "swipeleft", swipeleftHandler );
+		 	 function swipeleftHandler( event ){
+			 setTimeout(function() {
+					nextSCO();
+				},100);				
+		  }
+		});
+	</script>	
+	
+	
+	
+	<!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js" integrity="sha384-vFJXuSJphROIrBnz7yo7oB41mKfc8JzQZiCq4NCceLEaO4IHwicKwpJf9c9IpFgh" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.min.js" integrity="sha384-alpBpkh1PFOepccYVYDB4do5UnbKysX5WZXm3XxPqe5iKTfUKjNkCk9SaVuEZflJ" crossorigin="anonymous"></script>
+	<script src="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+	
+	
+  
+</body>
+</html>

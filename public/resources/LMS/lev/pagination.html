@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Welcome to Convergys</title>
+<link rel="stylesheet" href="commonStyle.css" type="text/css" media="all" />
+<script src="../shared/scripts/coursedata.js"></script>	
+<script src="../shared/scripts/levfunctions.js"></script>
+<style>
+	html, body{
+		margin: 0px;
+		padding: 0px;
+		display: block;
+	}
+</style>
+<script type="text/javascript">
+	var controller = parent.controller;
+	function getPageNum(){
+		var temp = controller.getPageNum();
+		document.getElementById("pNum").innerHTML = temp;
+		return temp;
+	}
+</script>	
+</head>
+
+<body onLoad="getPageNum()">
+<div class="pNumber effect8" id="pNum">
+<!--<script>
+	document.write(controller.getPageNum());
+</script>-->	
+</div>
+</body>
+</html>

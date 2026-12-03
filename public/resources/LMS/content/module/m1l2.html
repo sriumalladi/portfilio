@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Welcome to XYZ</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+<link rel="stylesheet" href="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.css">
+<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+<script src="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+<!--<link rel="stylesheet" type="text/css" href="../css/bootstrap.css" media="all" /> -->
+<link rel="stylesheet" type="text/css" href="../css/style.css" media="all" />
+	<script>
+	function getController(){
+		if(window.opener){
+				return window.opener.parent.frames.LEVController;
+			}else{
+				return parent.parent.frames.LEVController;
+			}
+		}
+
+	function nextSCO(){
+		getController().nextSCO();
+	}
+
+	function previousSCO(){
+		getController().previousSCO();
+	}
+	
+	function openOutLine(){
+		getController().openOutLine();
+	}	
+		
+			
+</script>
+</head>
+
+<body>
+	<div class="page-wrap" id="page-wrap">
+			<div class="container rounded">
+				<h4 class="header">Course Objectives</h4>
+				<!-- Stack the columns on mobile by making one full-width and the other half-width -->
+				<div class="row m-3 mb-0">
+					<div class="col-4 col-sm-4 col-md-8 col-lg-4 col-xl-auto align-self-baseline">
+						<img src="../images/page_2.png" class="img-fluid" alt="Coach"/>
+					</div>
+					<div class="col-12 col-sm-8 col-md-12 col-lg-8 col-xl-8 bg-XYZ d-table-cell align-self-center mb-2">
+						<h5><p>This course is designed to:</p></h5>
+						<ul> <!-- Parent of all animated text to use hide class and all child item should provide id i.e a1, a2, a3... -->
+							<li id="a1">Identify applicable laws that affect XYZ</li>
+							<li id="a2">Discuss how these laws impact XYZ</li>
+							<li id="a3">Supply the core concepts and principles of the policy</li>
+							<li id="a4">Provide guidelines to follow when engaging third parties</li>
+							<li id="a5">Detail processes and procedures to follow for compliance</li>
+						</ul>
+					</div>			  
+				</div>
+			</div>
+		</div>	
+<!-- Footer comes here -->
+	<div class="footer">
+		<audio controls id="player" autoplay>
+			<source src="../audio/Slide02.mp3" type="audio/mpeg">
+		</audio>
+		<div class="footerclass">
+			<iframe src="footer.html" frameborder="0" scrolling="no" width="100%" height="100%" id="footerText"></iframe>
+		</div>
+	</div>
+	
+	<!-- Time display div for animation -->
+	<div id="time"></div><br/><div id="result"></div>
+	
+	<script>
+		$(function(){
+		  $("#page-wrap").on( "swipeleft", swipeleftHandler );
+		  $("#page-wrap").on( "swiperight", swiperightHandler );
+		 function swipeleftHandler( event ){
+			  setTimeout(function() {
+						nextSCO();
+			 },100);
+			 }
+			function swiperightHandler( event ){
+				 setTimeout(function() {
+						previousSCO();
+				},100);
+				
+				
+			}
+	
+			$("#page-wrap").bind( "taphold", tapholdHandler );
+			function tapholdHandler(event){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === true){
+				   	openOutLine();
+				   }
+			}
+			
+			$("#page-wrap").bind( "tap", tapHandler );
+			function tapHandler( event ){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === false){
+				   	openOutLine();
+				   }							
+			}
+			
+		});
+	</script>
+</body>
+</html>

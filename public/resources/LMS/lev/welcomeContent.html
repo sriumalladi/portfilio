@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Welcome to Convergys</title>
+<link rel="stylesheet" href="commonStyle.css" media="all" />
+<style type="text/css">
+	body{
+		background:linear-gradient(115deg,rgba(0,160,175,.7),rgba(6,51,180,.7)), url(../shared/images/home_bg.svg);
+		background-size:cover;
+		height: 100vh;
+	}
+	
+</style>
+<script language="JavaScript" type="text/JavaScript">
+		function getController(){
+		if(window.opener){
+			return window.opener.parent.frames.LEVController;
+		}else{
+			return parent.parent.frames.LEVController;
+		}
+	}
+		var controller = parent.parent.frames.LEVController;
+	
+	function welcomeContent(){
+		var temp = getController().getHomeButtons();
+		document.getElementById("homeButton").innerHTML = temp;
+		getController().showHeader();
+		
+		return temp;
+	}
+		
+</script>
+</head>
+
+<body onLoad="welcomeContent()">
+	<div class="homePage">
+		<div class="homepageMain">
+			<div><span class="welcomeText">Welcome</span><br/><br/>
+				<div class="lastLesson">Last Lesson Reviewed :
+					<span class="lastLName">
+					<script language="javascript">
+						document.write(parent.parent.frames.LEVController.getLastVisted());
+					</script>	
+					</span>
+				</div>
+				<div style="clear: left"></div>
+				<div class="homeSection">
+					<span class="progressText">Course Progress</span>
+					<span class="status">
+						<script language="javascript">
+							var x = parent.parent.frames.LEVController.getCourseProgress();
+							var status = "INCOMPLETE";
+							if(x >= 100){
+								status = "COMPLETED"
+							}
+							document.write( x + "% " + "<br/>" + status );
+										
+						</script>
+					</span>
+				</div>
+				<div class="homeSection">
+					<div class="resume">
+						<div id="homeButton">
+							<input type="button" />			
+						</div>
+					</div>
+				</div>
+			</div>
+			
+		</div>	
+	</div>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Welcome to XYZ</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+<link rel="stylesheet" href="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.css">
+<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+<script src="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+<!--<link rel="stylesheet" type="text/css" href="../css/bootstrap.css" media="all" /> -->
+<link rel="stylesheet" type="text/css" href="../css/style.css" media="all" />
+<style>
+.qboxB{
+	border:2px solid #538fbe;
+	padding:3px;
+	width:85%;
+	margin:5px auto;
+	background:#d6e1ff;
+	color:#082782;
+	font-size: 0.8em;
+	font-weight: normal;
+	text-align: left;
+	line-height: 1.2;
+	border-radius: 5px;
+}
+.steps > *{
+	float:left;
+	color:#082782;
+}
+.steps p{
+	clear: left;
+	background:url(../images/step.png) right top no-repeat;
+	height:65px;
+	width:129px;
+	font-weight:bold;
+	padding-top:30px;
+	padding-left:20px;
+	font-size:12px;
+	text-indent:30px;
+}
+.steps span{
+	display:block;
+	border:2px solid #538fbe;
+	padding:5px;
+	width:70%;
+	margin-left:30px;
+	margin-bottom:2px;
+	font-weight:normal;
+	font-size:12px;
+	border-radius: 5px;
+}
+.steps span ul{
+	margin-top:0px;
+	padding-top:0px;
+}
+</style>
+	<script>
+	function getController(){
+		if(window.opener){
+				return window.opener.parent.frames.LEVController;
+			}else{
+				return parent.parent.frames.LEVController;
+			}
+		}
+
+	function nextSCO(){
+		getController().nextSCO();
+	}
+
+	function previousSCO(){
+		getController().previousSCO();
+	}
+	function openOutLine(){
+		getController().openOutLine();
+	}
+
+</script>
+	
+</head>
+
+<body>
+	<div class="page-wrap" id="page-wrap">
+		<div class="container rounded h-100">
+			<h4 class="header">Mandatory Due Diligence for Covered Third Parties</h4>
+			<!-- Stack the columns on mobile by making one full-width and the other half-width -->
+			<div class="row m-3 mb-0 h-100">
+			  	<div class="col-12 bg-XYZ align-self-center mb-2">
+					<div class="qboxB" style="width:150px; float:left; margin-right:10px"><b>STEPS:</b></div>
+					<div class="qboxB" style="width:70%; float:left"><b>MANDATORY DUE DILIGENCE</b></div>
+					<div class="hide"> <!-- Parent of all animated text to use hide class and all child item should provide id i.e a1, a2, a3... -->
+					<div id="a1" class="steps">
+						<p>
+							STEP1:
+						</p>
+						<span>
+							OBTAIN DUE DILIGENCE DOCUMENTS FROM REGIONAL LEGAL CONTACT OR COMPLIANCE:
+							<ul>
+								<li>The XYZ business contact that is responsible for engaging the third party completes the Report for Appointment of Third Parties.</li>
+								<li>The Third-Party Questionnaire is sent with a copy of the XYZ Code of Conduct and Anti-Corruption Policy, then completed by the third party.</li>
+							</ul>
+						</span>
+					</div>
+					<div id="a2" class="steps">
+						<p>
+							STEP2:
+						</p>
+						<span>
+							SEND COMPLETED DOCUMENTS TO COMPLIANCE FOR REVIEW:
+							<ul>
+								<li>The Compliance Office will work with the business contact to facilitate any additional due diligence that is deemed appropriate (for example, PEP list check, background check, references check, watch-list screening, and so on).</li>
+							</ul>
+						</span>
+					</div>
+
+
+					<div id="a3" class="steps">
+						<p>
+							STEP3:
+						</p>
+						<span>
+							RECEIVE RESULT OF DUE DILIGENCE:
+							<ul>
+								<li>If successful, Compliance will tell the business contact to proceed with the engagement.</li>
+								<li>If unsuccessful, Compliance will contact the third party about the result and add the name to an internal list of denied third parties.</li>
+							</ul>
+						</span>
+					</div>
+
+					<div id="a4" class="steps">
+						<p>
+							STEP4:
+						</p>
+						<span>
+							COMPLETE CONTRACT: 
+							<ul>
+								<li>Obtain the applicable contract template with FCPA language from the regional legal contact.</li>
+								<li>Seek legal review of the contract prior to execution.</li>
+							</ul>
+						</span>
+					</div>
+
+					<div id="a5" class="steps">
+						<p>
+							STEP5:
+						</p>
+						<span>
+							UPON EXECUTION OF THE CONTRACT, COMPLETE THE FINAL STEP:
+							<ul>
+								<li>Inform Compliance and send the originals to the regional legal contact.</li>
+							</ul>
+						</span>
+					</div>	
+					<div style="clear:left"></div>
+					</div>
+				</div>				
+			</div>
+		</div>					
+	</div>	
+		
+	<!-- Footer comes here -->
+	<div class="footer">
+		<audio controls id="player" autoplay>
+			<source src="../audio/Slide10.mp3" type="audio/mpeg">
+		</audio>
+		<div class="footerclass">
+			<iframe src="footer.html" frameborder="0" scrolling="no" width="100%" height="100%" id="footerText"></iframe>
+		</div>
+	</div>
+	
+	<!-- Time display div for animation -->
+	<div id="time"></div><br/><div id="result"></div>
+	<script>
+	var myTime = [ 17, 94, 237, 244, 273]; // Provide Audio time details in array to animate text
+	var myText = document.getElementsByTagName("div"); // Change Tag name if used other than li
+	var newTime;	
+	var aud = document.getElementById("player");// Audio tag id should be player
+	
+	aud.ontimeupdate = function() {myFunction()};	
+	function myFunction() {	
+    //document.getElementById("time").innerHTML = aud.currentTime;  /* Open this comment shows Time of each audio content to set in array*/
+	newTime = aud.currentTime;		
+	linkAnimation();		
+	}
+	
+	function linkAnimation(){		
+		for(var i=0; i< myText.length; i++ ){
+			if(newTime > myTime[i]){
+				document.getElementById("a" +[i+1]).style.display = "block"; // Change to list-item to block to hide bullet points
+			}
+			
+		}	
+	}		
+		
+	$(function(){
+		  $("#page-wrap").on( "swipeleft", swipeleftHandler );
+		  $("#page-wrap").on( "swiperight", swiperightHandler );
+		 function swipeleftHandler( event ){
+			  setTimeout(function() {
+						nextSCO();
+			 },100);
+			 }
+			function swiperightHandler( event ){
+				 setTimeout(function() {
+						previousSCO();
+				},100);
+				
+				
+			}
+	
+			$("#page-wrap").bind( "taphold", tapholdHandler );
+			function tapholdHandler(event){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === true){
+				   	openOutLine();
+				   }
+			}
+			
+			$("#page-wrap").bind( "tap", tapHandler );
+			function tapHandler( event ){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === false){
+				   	openOutLine();
+				   }							
+			}
+			
+		});
+		
+	</script>
+	
+	
+</body>
+</html>

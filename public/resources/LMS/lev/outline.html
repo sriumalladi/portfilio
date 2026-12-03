@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Welcome to Convergys</title>
+<link rel="stylesheet" href="commonStyle.css" media="all" />
+<script src="../shared/scripts/coursedata.js"></script>	
+<script src="../shared/scripts/levfunctions.js"></script>
+<style type="text/css">
+	html, body, div{
+		height:100%;
+}
+	
+</style>
+</head>
+
+<body onLoad="updateStatus()">
+<script language="javascript">
+	
+	function getController(){
+		if(window.opener){
+			return window.opener.parent.frames.LEVController;
+		}else{
+			return parent.parent.frames.LEVController;
+		}
+	}
+		var controller = parent.parent.parent.frames.LEVController;
+	 
+	
+	function updateStatus(){		
+		var getVisit = getController().updateCourseStatus();
+		for(var i=0; i<= getVisit.length; i++){			
+			if(getVisit[i] == 0){				
+				document.getElementsByTagName("a")[i].className ='visited';
+							
+			}else if(getVisit[i] == 1){
+				document.getElementsByTagName("a")[i].className ='active';				
+			}
+		}
+		currentPage();
+		return getVisit;
+	}
+	
+	
+	function showMenu(M){
+		var li = M;
+		var x = document.getElementsByClassName(li);
+		var z = document.getElementById(li);
+		for (var i = 0; i < x.length; i++){
+			 
+			if (x[i].style.display === 'none') {
+					x[i].style.display = 'block';
+				z.className = "moduleName";
+					
+			} else {
+        		x[i].style.display = 'none';
+				z.className = "moduleName up";
+    		}
+			        	
+    	}
+	}
+	
+	function currentPage(){
+		var temp = controller.getLastVisitedSco();
+		var n = temp.split("~");
+		var getCP = n[1];
+		document.getElementsByTagName("a")[getCP].className ='disabled';		
+		//alert(temp);
+	}
+	
+	function goToSCO(l, k){
+		var nav = k +"~"+l;
+		//alert(nav);
+		var t = controller.goToSCO(nav);
+		updateStatus();
+		showMenu();
+		//alert(nav);
+		//document.getElementsByTagName("a")[l].className ='disabled';
+		return t;		
+	}
+	</script>
+<div class="leftNav">
+	<ul id="outLine">
+	
+	</ul>
+</div>
+<script>
+(function() {
+	for(var i=0; i<=course.length;i++){
+		var modules = course[i].title;
+		var moduleId = [i];
+		var temp = '';
+		//alert(course.length);
+			if(modules == "" || modules == null){
+				temp = '';
+			}else{
+				temp = '<div id="'+moduleId+'" class="moduleName" onClick = "showMenu('+moduleId+')">' + modules + '</div>';
+			}
+				
+		 		for(var j=0; j<course[i].length; j++){					
+					var t = course[i][j].title;
+					//alert(t);
+					lessonId = j;
+					temp += '<li class = "'+moduleId+'"><a class="" href="#" onClick="goToSCO('+lessonId+','+moduleId+')"> '+t+' </a></li>';
+				}
+						document.getElementById('outLine').innerHTML += temp;
+	   					
+	   			}
+	
+	})();
+</script>
+</body>
+</html>

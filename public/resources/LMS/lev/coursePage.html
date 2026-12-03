@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>CoursePage Outline Content Left Menu and Navigations Right and Left</title>
+<link rel="stylesheet" href="commonStyle.css" type="text/css" media="all" />
+<style>
+	
+</style>
+<script language="javascript">
+		var controller = null;		
+		function setFrames(){
+			controller = parent.frames.LEVController;
+			parent.frames.LEVController.setLessonFrame(this.frames.lesson);
+			parent.frames.LEVController.setLessonLFrame(this.frames.lFrame);
+			parent.frames.LEVController.setLessonRFrame(this.frames.rFrame);
+			parent.frames.LEVController.setPnum(this.frames.pNum);
+			parent.frames.LEVController.setCourseFrameSet(document.getElementById('courseFrame'));
+			//parent.frames.LEVController.setLessonRFrame(this.frames.rFrame);
+			parent.frames.LEVController.setContentFrameSet(document.getElementById('courseContent'));
+			parent.frames.LEVController.setPnumAni(document.getElementById('fNum'));
+			parent.frames.LEVController.setNavigationFrameSet(document.getElementById('lNavigation'));
+			//parent.frames.LEVController.setNavigationFrameSet(document.getElementById('fNum'));
+			parent.frames.LEVController.setOutLineFrame(this.frames.outline);
+		
+		}
+</script>
+</head>
+<body onLoad="setFrames()">
+<iframe src="outline.html" name="outline" scrolling="no" frameborder="0" id="courseFrame" class="" allowtransparency="true"></iframe>
+<iframe src="blank.html" name="lesson" class="" scrolling="auto" frameborder="0" id="courseContent"></iframe>
+<iframe src="pagination.html" name="pNum" scrolling="no" frameborder="0" id="fNum" allowtransparency="true"></iframe>
+<iframe src="blank.html" name="lFrame" class="" scrolling="no" frameborder="0" id="lNavigation" allowtransparency="true"></iframe>
+<iframe src="blank.html" name="rFrame" class="" scrolling="no" frameborder="0" id="rNavigation" allowtransparency="true"></iframe>		
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Welcome to XYZ</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+<link rel="stylesheet" href="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.css">
+<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+<script src="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+<!--<link rel="stylesheet" type="text/css" href="../css/bootstrap.css" media="all" /> -->
+<link rel="stylesheet" type="text/css" href="../css/style.css" media="all" />
+	<script>
+	function getController(){
+		if(window.opener){
+				return window.opener.parent.frames.LEVController;
+			}else{
+				return parent.parent.frames.LEVController;
+			}
+		}
+
+	function nextSCO(){
+		getController().nextSCO();
+	}
+
+	function previousSCO(){
+		getController().previousSCO();
+	}
+	function openOutLine(){
+		getController().openOutLine();
+	}
+
+</script>
+	<style>
+ul{
+background:url(../images/redflag.png)no-repeat center;
+}
+ul{
+background:url(../images/redflag.png)no-repeat center;
+}
+</style>
+</head>
+
+<body>
+	<div class="page-wrap" id="page-wrap">
+		<div class="container rounded h-100">
+			<h4 class="header">Warning Signs When Engaging Covered Third Parties (cont.)</h4>
+			<!-- Stack the columns on mobile by making one full-width and the other half-width -->
+			<div class="row m-3 mb-0 h-100">
+			  	<div class="col-12 bg-convergys align-self-center mb-2">
+					<h4><p>This course is designed to:</p></h4>
+					<ul> <!-- Parent of all animated text to use hide class and all child item should provide id i.e a1, a2, a3... -->
+						<li id="a1">A reference check reveals the third party's flawed background or reputation.</li>
+						<li id="a2" style="visibility:hidden">The third party requests unusual contract terms or payment arrangements that raise local law issues, such as payment in cash, payment in another country's currency, or payment in a third country.</li>
+						<li id="a3" style="visibility:hidden">Due diligence reveals that the third party is a shell company or has some other unorthodox corporate structure.</li>
+						<li id="a4" style="visibility:hidden">The only qualification the third party brings to the venture is influence over government officials.</li>
+						<li id="a5">The third party objects to anti-corruption law representations in XYZ agreements.</li>
+						<li id="a6" style="visibility:hidden">The third party requires that his or her identity or, if the third party is a company, the identity of the company's owners, principals, or employees, not be disclosed.</li>
+						<li id="a7">The third party is suggested by a government official or the customer, particularly one with discretionary authority over the business at issue.</li>
+						<li id="a8" style="visibility:hidden">The third party has a close personal or family relationship, or a business relationship, with a government official or relative of a government official, and such relationship is not disclosed.</li>
+						<li id="a9" style="visibility:hidden">The third party's commission or fee exceeds the "going rate."</li>
+						<li id="a10" style="visibility:hidden">The transaction involves a country known for corrupt payments.<br/><br/></li>
+					</ul>
+					<table  bgcolor="#fbc8c8" height="50px" width="75%" align="center" border="0" style="border-radius: 5px"><tr><td align="center" style="list-style:none; text-align:center; background:#fbc8c8; width:500px; padding:4px; font-size:16px"><b>If the background investigation uncovers any red flags, such as any of the above, more in-depth inquiry may be required.</b></td></tr> </table>
+				</div>
+				
+			</div>
+		</div>					
+	</div>	
+		
+	<!-- Footer comes here -->
+	<div class="footer">
+		<audio controls id="player" autoplay>
+			<source src="../audio/Slide14.mp3" type="audio/mpeg">
+		</audio>
+		<div class="footerclass">
+			<iframe src="footer.html" frameborder="0" scrolling="no" width="100%" height="100%" id="footerText"></iframe>
+		</div>
+	</div>
+	
+	<!-- Time display div for animation -->
+	<div id="time"></div><br/><div id="result"></div>
+	<script>
+	$(function(){
+		  $("#page-wrap").on( "swipeleft", swipeleftHandler );
+		  $("#page-wrap").on( "swiperight", swiperightHandler );
+		 function swipeleftHandler( event ){
+			  setTimeout(function() {
+						nextSCO();
+			 },100);
+			 }
+			function swiperightHandler( event ){
+				 setTimeout(function() {
+						previousSCO();
+				},100);
+				
+				
+			}
+	
+			$("#page-wrap").bind( "taphold", tapholdHandler );
+			function tapholdHandler(event){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === true){
+				   	openOutLine();
+				   }
+			}
+			
+			$("#page-wrap").bind( "tap", tapHandler );
+			function tapHandler( event ){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === false){
+				   	openOutLine();
+				   }							
+			}
+			
+		});
+		
+	</script>
+	
+	
+</body>
+</html>

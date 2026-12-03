@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Welcome to Convergys</title>
+<link rel="stylesheet" href="commonStyle.css" media="all" />
+<script language="JavaScript" type="text/JavaScript">
+		var controller = parent.frames.LEVController;
+
+		function getController(){
+			return parent.frames.LEVController;
+		}
+
+		function startCourse(){
+			controller.startCourse();
+		}
+
+		function resumeCourse(){
+			controller.resumeCourse();
+		}
+
+		function goHome(){
+			controller.goHome();
+		}
+
+		function openGlossary(){
+			controller.openGlossary();
+		}
+
+		function openResource(){
+			controller.openResource();
+		}
+
+		function openNote(){
+			controller.openNote();
+		}
+
+		function openOutLine(){
+			controller.openOutLine();
+		}
+
+		function openScore(){
+			controller.openScore();
+		}
+		
+		
+		</script>
+</head>
+
+<body>
+		<script language="JavaScript" type="text/JavaScript">
+			// Dyanmically write the navigation controlls at run time
+			if(controller.getNavigationControlls != null){
+				document.write( controller.getNavigationControlls());
+			}
+			
+	 </script>
+</body>
+</html>

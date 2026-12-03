@@ -1,0 +1,178 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Welcome to XYZ</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">
+<link rel="stylesheet" href="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.css">
+<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+<script src="//code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+<!--<link rel="stylesheet" type="text/css" href="../css/bootstrap.css" media="all" /> -->
+<link rel="stylesheet" type="text/css" href="../css/style.css" media="all" />
+<style>
+.qboxW{
+	border:2px solid #538fbe;
+	padding:3px;
+	width:85%;
+	margin:0px auto;
+	background:#ffffff;
+	color:#082782;
+	font-size: 0.8em;
+	font-weight: normal;
+	text-align: center;
+	line-height: 1.2;
+	border-radius: 5px;
+}
+.qboxB{
+	border:2px solid #538fbe;
+	padding:7px;
+	width:85%;
+	margin:5px auto;
+	background:#d6e1ff;
+	color:#082782;
+	font-size: 0.8em;
+	font-weight: normal;
+	text-align: left;
+	line-height: 1.2;
+	border-radius: 5px;
+}
+.hide div{
+position:relative;
+
+}
+</style>
+	<script>
+	function getController(){
+		if(window.opener){
+				return window.opener.parent.frames.LEVController;
+			}else{
+				return parent.parent.frames.LEVController;
+			}
+		}
+
+	function nextSCO(){
+		getController().nextSCO();
+	}
+
+	function previousSCO(){
+		getController().previousSCO();
+	}
+	function openOutLine(){
+		getController().openOutLine();
+	}
+
+</script>
+	
+</head>
+
+<body>
+	<div class="page-wrap" id="page-wrap">
+		<div class="container rounded h-100">
+			<h4 class="header">Identifying Covered Third Parties</h4>
+			<!-- Stack the columns on mobile by making one full-width and the other half-width -->
+			<div class="row m-3 mb-0 h-100">
+			  	<div class="col-12 bg-XYZ align-self-center mb-2">
+					<div class="qboxW">
+						<p><b>WHEN IS THE MANDATORY PROCESS TRIGGERED?</b></p>
+						<p><b>Ask the following questions when engaging third parties:</b></p>
+					</div>
+					<div class="hide">
+						<div class="qboxB" id="a1">
+						  <p><b>QUESTION ONE</b></p>
+							<p>Will the third party be assisting XYZ in its efforts to <b>obtain new business</b> or <b>retain existing business</b> (for example, business development agents) <b>outside the United States</b> and <b>acting on our behalf in any way</b>?</p>
+						</div>
+						<div class="qboxB" id="a2">
+						  <p><b>QUESTION TWO</b></p>
+							<p>Will the third party interact with <b>government officials outside the United States</b> on behalf of XYZ?</p>
+							<p>Definition of <i>Government Official:</i></p>
+							<ul>
+								<li>Any elected or appointed government official, or any department or agency of such a government </li>
+								<li>Any candidate for office in any government, or any political party or official of a political party</li>
+								<li>Any official or employee of a public international organization (such as World Bank, UN, and so on) </li>
+								<li>Any department or agency of such an organization </li>
+								<li>Any official, representative, or employee of a business that is owned or controlled by a government</li>
+								<li>Irrespective of rank, title, or stature </li>
+							</ul>
+						</div>
+						<div id="a3" class="qboxW">
+							<p><b>IF YOU ANSWERED "YES" TO 1 OR 2, YOU HAVE IDENTIFIED A COVERED THIRD PARTY.</b></p>
+						</div>
+					</div>
+				</div>
+				
+			</div>
+		</div>					
+	</div>	
+		
+	<!-- Footer comes here -->
+	<div class="footer">
+		<audio controls id="player" autoplay>
+			<source src="../audio/Slide09.mp3" type="audio/mpeg">
+		</audio>
+		<div class="footerclass">
+			<iframe src="footer.html" frameborder="0" scrolling="no" width="100%" height="100%" id="footerText"></iframe>
+		</div>
+	</div>
+	
+	<!-- Time display div for animation -->
+	<div id="time"></div><br/><div id="result"></div>
+	<script>
+	var myTime = [ 64, 91, 172]; // Provide Audio time details in array to animate text
+	var myText = document.getElementsByTagName("div"); // Change Tag name if used other than li
+	var newTime;	
+	var aud = document.getElementById("player");// Audio tag id should be player
+	
+	aud.ontimeupdate = function() {myFunction()};	
+	function myFunction() {	
+    //document.getElementById("time").innerHTML = aud.currentTime;  /* Open this comment shows Time of each audio content to set in array*/
+	newTime = aud.currentTime;		
+	linkAnimation();		
+	}
+	
+	function linkAnimation(){		
+		for(var i=0; i< myText.length; i++ ){
+			if(newTime > myTime[i]){
+				document.getElementById("a" +[i+1]).style.display = "block"; // Change to list-item to block to hide bullet points
+			}
+			
+		}	
+	}	
+		
+	$(function(){
+		  $("#page-wrap").on( "swipeleft", swipeleftHandler );
+		  $("#page-wrap").on( "swiperight", swiperightHandler );
+		 function swipeleftHandler( event ){
+			  setTimeout(function() {
+						nextSCO();
+			 },100);
+			 }
+			function swiperightHandler( event ){
+				 setTimeout(function() {
+						previousSCO();
+				},100);
+				
+				
+			}
+	
+			$("#page-wrap").bind( "taphold", tapholdHandler );
+			function tapholdHandler(event){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === true){
+				   	openOutLine();
+				   }
+			}
+			
+			$("#page-wrap").bind( "tap", tapHandler );
+			function tapHandler( event ){
+				if(parent.parent.parent.frames.LEVController.isOutlineExpand === false){
+				   	openOutLine();
+				   }							
+			}
+			
+		});
+		
+	</script>
+	
+	
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css" integrity="sha384-PsH8R72JQ3SOdhVi3uxftmaW6Vc51MKb0q5P2rRUpPvrszuE4W1povHYgTpBfshb" crossorigin="anonymous">		
+<title>Welcome to Convergys</title>
+<style type="text/css">
+	html, body{
+		margin: 0px;
+		padding: 0px;
+		overflow: hidden;
+		background: #525659;
+		font-family: Arial, Gotham, "Helvetica Neue", Helvetica, "sans-serif";
+		font-size: 1.2em;
+		line-height:1.4em;
+		min-width:850px; 
+	}
+	div{
+		width:800px;
+		margin: 18% auto;
+		height: 95%;
+		color: #fff;		
+	}
+</style>
+<script type="text/javascript">
+		var courseWin = null;
+		var str1 = "scrollbars=yes,menubar=no,location=no,toolbar=0,resizable=yes,left=0,screenX=0,top=0,screenY=0";
+
+	if (window.screen) {
+		    //var aw1 = screen.availWidth - 10;
+  			//var ah1 = screen.availHeight - 80;  			
+			var aw1 = screen.width -20;
+			var ah1 = screen.height -80;  			
+  			str1 += ",height=" + ah1;
+  			str1 += ",innerHeight=" + ah1;
+  			str1 += ",width=" + aw1;
+  			str1 += ",innerWidth=" + aw1;
+		}
+	function startCourse(){
+		//courseWin = document.getElementById("container").innerHTML='<object type="text/html" data="lev/index_lev.html"></object>';
+		courseWin = window.open ("index_lev.html", "courseWin", str1);
+		courseWin.focus();
+	}
+	
+	window.onbeforeunload = function (evt) {
+		if(courseWin){
+			return "If You close this window, your data will not be captured and you will not receive credit."; 
+		}				
+	}
+			
+	function doUnload(){
+		if(courseWin && courseWin.close){
+			courseWin.close();
+			//self.close();
+		}
+	}
+	
+	function closeWindow(){
+		courseWin = null;
+		self.close();
+	}
+		
+	</script>
+</head>
+
+<body onLoad="startCourse()" onunload="doUnload()">
+<div>
+	Please do not close this window until you are done with the course.<br/>Your course has been launched in a new window.<br/>After completing the course, click the <b>'Exit Course'</b> link to close the course window and return to this page.<br/>Then, close this window by clicking the <b>[X]</b> button in the top-right corner.
+</div>
+</body>
+</html>

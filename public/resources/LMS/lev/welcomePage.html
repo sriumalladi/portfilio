@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>New LEV</title>
+<link rel="stylesheet" href="commonStyle.css" type="text/css" media="all" />
+<style>
+
+</style>
+<script language="javascript">
+		var controller = null;		
+		function setFrames(){
+			controller = parent.frames.LEVController;
+			parent.frames.LEVController.setOutLineFrameHome(this.frames.outline);
+			//controller.openOutLine();
+		}
+		
+</script>
+</head>
+<body onLoad="setFrames()">
+	<iframe name="navBar" src="navBar.html" id="header" scrolling="no"></iframe>
+	<iframe  src="outline.html" name="outline" scrolling="no" frameborder="0" id="leftNav"></iframe>
+	<iframe name="content" src="welcomeContent.html" id="rightPanel" scrolling="no" frameborder="0"></iframe>
+</body>
+</html>

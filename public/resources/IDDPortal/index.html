@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+
+<html class="fsvs demo no-touch  csstransforms csstransforms3d csstransitions mozilla" style="overflow:visible" lang="en">
+
+	<head>
+		<meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE" />
+		<!--<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">-->
+		<meta name="viewport" content="width=device-width, initial-scale=1" discription="Specialist in Web Design, Graphic Design, UI, UX, Responsive Design, Bootstrap, HTML5, CSS3, Java Script, Angular, JavaScript Framework, ActionScript2, Action Script3, Animation, Prototyping, eLearning, Frontend Design/Development, Node JS, NPM, Mobile App, Logo Design, Print media."/>
+		<meta property="og:type" content="Website Teambook sample look and feel" />
+		<meta charset="UTF-8">
+		<title>Teambook</title>
+		<meta name="description" content="on-boarding portal">
+		<meta name="viewport" content="width=device-width, user-scalable=no">
+		
+		<!--<link href="http://netdna.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
+		<link href='http://fonts.googleapis.com/css?family=Oswald:400,300,700' rel='stylesheet' type='text/css'>-->
+		<link rel="shortcut icon" href="pics/favicon.ico" />
+        <link rel="shortcut icon" href="pics/favicon_small.ico" />
+		
+        
+        <link rel="stylesheet" href="./css/style.css">
+		<!-- Menu Styles -->
+		<link rel="stylesheet" href="./css/menuStyle.css">
+		<!-- Clint Page Styles -->
+		
+		
+		<!-- jQuery -->
+       	<script src="./js/_dependent/greensock/TweenMax.min.js"></script>
+		<script src="./js/_dependent/jquery.min.js"></script>	
+		<script src="./js/jquery.scrollmagic.js"></script>
+		<script src="./js/jquery.scrollmagic.debug.js"></script>
+		<script src="./js/jquery-1.11.0.min.js"></script>
+		<script src="./js/jquery-migrate-1.2.1.min.js"></script>
+		<script src="./js/jquery.swipe-events.js"></script>
+        <script src="js/pdc-course-links.js"></script>
+		
+		<!-- jQuery FSVS Plugin & Style-->
+		<link rel="stylesheet" href="./css/fsvs.css">
+		<script src="./js/fsvs.js"></script>
+		
+		
+		<!-- jQuery Ri Modal Plugin & Style -->
+
+		
+		<!-- jQuery ToolTipster Plugin & Style -->	
+		
+		
+		
+		<!-- Init -->
+		<script src="./js/main.js"></script>
+		
+	<script>
+			$(window).load(function(){
+				if(	$( "#fsvs-pagination li" ).hasClass( "active" )){					
+					//$("#mainHeader .top_title").text('Srinu');
+				}
+				var k =0;
+					
+			$(".pagination-link").click(function(){
+			//$("#fsvs-pagination").on("click", ".pagination-link", function(event){
+				
+				
+				var index = $( ".pagination-link" ).index(this);
+					
+				
+				if(index == 6 && k != 1){
+					$("#mainHeader .top_title").text('Radar');
+					$("#mainHeader .top_title").css({
+						'background-position': '10px 0px',
+						'background-color':'rgba(2, 125, 221, 0.3)'
+						});
+					$("#mainHeader .top_title").animate({ top: "-=200" }, 0 )
+					$("#mainHeader .top_title").animate({ top: "+=200" }, 1200 );
+					$('#mainHeader').css({'box-shadow': '0px 2px 8px rgba(2, 125, 221, 0.5)', 'transition': 'all 1.7s linear 0s'});
+					k=1;
+										
+						
+				}else if( index == 7  && k != 2){
+					$("#mainHeader .top_title").text('Awards');
+					$("#mainHeader .top_title").css({'background-position': '10px -110px',
+					'background-color':'rgba(35, 224, 195, 0.5)'
+					
+					});
+					$("#mainHeader .top_title").animate({ top: "-=200" }, 0 )
+					$("#mainHeader .top_title").animate({ top: "+=200" }, 1200 );
+					$('#mainHeader').css({'box-shadow': '0px 2px 8px rgba(35, 224, 195, 0.9)', 'transition': 'all 1.7s linear 0s'});
+					k=2;
+					
+				}else if( index == 8 && k != 3){
+					$("#mainHeader .top_title").text('Events');
+					$("#mainHeader .top_title").css({'background-position': '10px -222px',
+					'background-color':'rgba(249, 238, 29, 0.7)'
+					});
+					$("#mainHeader .top_title").animate({ top: "-=200" }, 0 )
+					$("#mainHeader .top_title").animate({ top: "+=200" }, 1200 );
+					$('#mainHeader').css({'box-shadow': '0px 2px 8px rgba(249, 238, 29, 0.7)', 'transition': 'all 1.7s linear 0s'});
+					k=3;
+					
+				}else if( index == 9 && k != 4 ){
+					$("#mainHeader .top_title").text('Resources');
+					$("#mainHeader .top_title").css({'background-position': '10px -352px',
+					'background-color':'rgba(255, 88, 26, 0.4)'					
+					});
+					$("#mainHeader .top_title").animate({ top: "-=200" }, 0 )
+					$("#mainHeader .top_title").animate({ top: "+=200" }, 1200 );
+					$('#mainHeader').css({'box-shadow': '0px 2px 8px rgba(255, 88, 26, 0.6)', 'transition': 'all 1.7s linear 0s'});
+					k=4;
+					
+				}else if( index == 10 && k != 5){
+					$("#mainHeader .top_title").text('Team');
+					$("#mainHeader .top_title").css({'background-position': '10px -493px',
+					'background-color':'rgba(249, 0, 69, 0.3)'	
+					});
+					$("#mainHeader .top_title").animate({ top: "-=200" }, 0 )
+					$("#mainHeader .top_title").animate({ top: "+=200" }, 1200 );
+					$('#mainHeader').css({'box-shadow': '0px 2px 8px rgba(249, 0, 69, 0.5)', 'transition': 'all 1.7s linear 0s'});
+					k=5;
+					
+				}
+				
+				
+			
+			});	
+			
+			
+		
+		});
+		
+					
+		
+		</script>
+
+	</head>
+	
+	
+	
+	<body class="active-slide-1 active-nth-slide-1">
+    			
+                
+                <div class="mainheader" id="mainHeader">
+                	<div class="omdlogo"></div>
+                    <div class="subtitle"></div>
+                    <div class="top_title"></div>
+                    <div class="cvglogo"></div>
+                </div>  
+               			
+          
+                
+		<div id="fsvs-body" style="transition: all 1s; -webkit-transition: all 1s; -webkit-transform: translate3d(0px, 0%, 0px); transform: translate3d(0px, 0%, 0px);">
+       
+				<!-- Home Page -->
+				<div class="slide nth-class-1 active-slide" id="slide-1">
+                    
+					
+					<div id="ldp" class="pageContent">
+						<div>
+							<picture>
+								<source srcset="pics/cvg-icon-green.png" media="(max-width: 768px)">
+								<source srcset="pics/cvg-icon-green.png">
+								<img src="pics/cvg-icon-green.png" alt="CVG Logo">
+							</picture><br/><br/>
+                            
+						</div>
+
+						<div>
+						<picture>
+							<source srcset="pics/CCT_logo.png" media="(max-width: 768px)">
+							<source srcset="pics/CCT_logo.png">
+							<img src="pics/CCT_logo.png" alt="OMD Logo">
+						</picture>
+						</div>
+						
+						<br/><br/>
+						<div class="sub_head">Welcome to the IDD Teambook Portal</div>
+						<!--<div style="float: right"><img src="pics/arrow_dwn.png" alt="Down Arrow"></div>-->
+                        
+                        <div id="mainnav">
+                        	<ul>
+                            	<li style="background:#fff url(pics/nav01_Clients.png)50% center no-repeat" class="pagination-link tooltip" title="Radar"><a href="#slide-2">Radar</a></li>
+                                <li style="background:#fff url(pics/nav02_Culture.png)50% center no-repeat" class="pagination-link tooltip" title="Awards"><a href="#slide-3">Awards</a></li>
+                                <li style="background:#fff url(pics/nav03_Industry.png)50% center no-repeat" class="pagination-link tooltip" title="Events"><a href="#slide-4">Events</a></li>
+                                <li style="background:#fff url(pics/nav05_Media.png)50% center no-repeat" class="pagination-link tooltip" title="Team"><a href="#slide-5">Resources</a></li>
+								
+                            </ul>
+                        </div>
+                      
+					</div>
+				</div>
+						
+				<!-- Updates and Announcements -->
+				<div class="slide nth-class-2" id="slide-2">
+                
+                
+                 <!-- <h4>Radar</h4>-->						
+                        	
+               			<div id="newUpdates">
+                        	<div id="next_back">
+                        	<span class="left"><</span><span class="right">></span>
+                       		</div>
+                            <div class="up_list">
+                            	<ul>
+                                	<li><img  class="img_fill" src="pics/list_item_001.jpg" /><a href="#">XYZ - Our Mission & Values</a><span>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span></li>
+                                    <li><img  class="img_fill" src="pics/list_item_002.png" /><a href="#">XYZ - Our Mission & Values</a><span>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span></li>
+                                    <li><img  class="img_fill" src="pics/list_item_003.jpg" /><a href="#">XYZ - Our Mission & Values</a><span>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span></li>
+                                    <li><img  class="img_fill" src="pics/list_item_004.png" /><a href="#">XYZ - Our Mission & Values</a><span>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span></li>
+                                    <li><img  class="img_fill" src="pics/list_item_005.jpg" /><a href="#">XYZ - Our Mission & Values</a><span>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span></li>
+                                    <li><img  class="img_fill" src="pics/list_item_006.jpg" /><a href="#">XYZ - Our Mission & Values</a><span>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span></li>
+                               
+                                </ul>
+                            
+                            </div>
+                            
+                        </div>		
+					
+					
+				</div>
+				
+				<!-- Special Kudos -->
+				<div class="slide nth-class-3" id="slide-3" style="position:relative">
+                     <!--<h4 style="color:#ffffff">Awards</h4>-->
+               			<div id="Kudos"> <!-- <div id="kudo_btn">
+                        	<span class="left"><</span><span class="right">></span>
+                       		</div>-->
+                            <div class="kudo">
+                            	<ul>
+                                	<li><img src="./pics/team/Becky.jpg"></img><span><b>Becky Chatman</b><i>Sr Mgr Instructional Design</i><a href="mailto:becky.chatman@XYZ.com">becky.chatman@XYZ.com</a><div class="kudo_bottom"> Division</div></span></li>
+                                    <li><img src="./pics/team/Ajo.jpg"></img><span><b>Ajo Jose</b><i>Mgr Media Design/Development</i><a href="mailto:Ajo.K.Jose@XYZ.com">Ajo.K.Jose@XYZ.com</a><div class="kudo_bottom"> Division</div></span></li>
+                                    <li><img src="./pics/team/Nikhil.jpg"></img><span><b>Nikhil Koliyot</b><i>Mgr Media Design/Development</i><a href="mailto:nikhil.koliyot@XYZ.com">nikhil.koliyot@XYZ.com</a><div class="kudo_bottom"> Division</div></span></li>
+                                   <li><img src="./pics/team/Raj.jpg"></img><span><b>Rituraj Choudhury</b><i>Specialist Media Design/Development</i><a href="mailto:Rituraj.Choudhury@XYZ.com">Rituraj.Choudhury@XYZ.com</a><div class="kudo_bottom"> Division</div></span></li>
+                                    <li><img src="./pics/team/ARun.jpg"></img><span><b>Arun Jose</b><i>Associate Media Design/Development</i><a href="mailto:Arun.Jose@XYZ.com">Arun.Jose@XYZ.com</a><div class="kudo_bottom"> Division</div></span></li>
+                                    <li><img src="./pics/team/Dhiraj.jpg"></img><span><b>Dhiraj Kataria</b><i>Specialist Media Design/Development</i><a href="mailto:dhiraj.kataria@XYZ.com">dhiraj.kataria@XYZ.com</a><div class="kudo_bottom"> Division</div></span></li>
+                               
+                                </ul>
+                            
+                            </div>
+                            
+                        </div>			
+					
+				</div>
+				
+				<!-- Events -->
+                
+                
+                <div class="slide nth-class-4" id="slide-4" style="position:relative">
+                  <!--<h4 id="txt" style="color:#fff">Events</h4>-->
+					<div id="IC">  
+                    <form class="pure_tabs"> 
+                    	<input type="radio" name="tab_control" id="tab1" checked>
+                        <input type="radio" name="tab_control" id="tab2">
+                        <input type="radio" name="tab_control" id="tab3">                
+                            <div class="concepts">
+                                <ul class="pure_tabs_list">
+                                    <li style="background:url(pics/call.png) top center no-repeat;" ><img src="pics/nav_arrow.png"/><label for="tab1">Birthday</label></li>
+                                    <li style="background:url(pics/finance.png) top center no-repeat"><img src="pics/nav_arrow.png"/><label for="tab2">Anniversary</label></li>
+                                    <li style="background:url(pics/health.png) top center no-repeat"><img src="pics/nav_arrow.png"/><label for="tab3">Work Anniversary</label></li>
+                                    <!--<li style="background:url(pics/tele.png) top center no-repeat" ><a class="button" data-id="4"><img src="pics/nav_arrow.png"/><span>Telecom</span></a></li>-->
+                                </ul>
+                            </div>
+                            
+                            
+                            <div class="contnet-bg">
+                        		<div id="nav-content" class="ic-content">
+                        
+                            <!-- Sec - 1 -->
+                                <div class="view">
+                                    <ul class="my_event_list">
+                                    	<li><span></span><img src="pics/team/Becky.jpg"/><div class="evn_title">Becky Chatman</div></li> 
+                                       <li><span></span><img src="pics/team/Kiran.jpg"/><div class="evn_title">Kiran Hesagodu</div></li> 
+                                       <li><span></span><img src="pics/team/Vicky.jpg"/><div class="evn_title">Vicky Pereira</div></li> 
+                                       <li><span></span><img src="pics/team/Jaita.jpg"/><div class="evn_title">Jaita Mullick</div></li>                                                                
+                                	</ul>
+                                    
+                                   
+                                </div>
+                                
+                               <!-- Sec - 2 -->   
+                                <div class="view">                                
+                                 	<ul class="my_event_list">
+										<li><span></span><img src="pics/team/Jaya.jpg"/><div class="evn_title">Jayashree Rangaswamy</div></li>                                     	
+                                       <li><span></span><img src="pics/team/Ajo.jpg"/><div class="evn_title">Ajo Jose</div></li> 
+                                       <li><span></span><img src="pics/team/Seena.jpg"/><div class="evn_title">Seena Ravindran</div></li> 
+                                       <li><span></span><img src="pics/team/Prasanth.jpg"/><div class="evn_title">Prasanth Prabhas Shetty</div></li>  
+                                                                                                        
+                                	</ul>
+                                </div>
+                                
+                             <!-- Sec - 3 -->   
+                                
+                                 <div class="view">
+                                     <ul class="my_event_list">
+                                    	<li><span></span><img src="pics/team/Nikhil.jpg"/><div class="evn_title">Nikhil Koliyot</div></li> 
+                                       <li><span></span><img src="pics/team/ARun.jpg"/><div class="evn_title">Arun Jose</div></li> 
+                                       <li><span></span><img src="pics/team/Raj.jpg"/><div class="evn_title">Rituraj Choudhury</div></li> 
+                                       <li><span></span><img src="pics/team/Srividya.jpg"/><div class="evn_title">Srividya V</div></li>                                                                                                         
+                                	</ul>
+                                 </div>
+                                 
+                                 
+                        	</div>	
+                        
+                        </div>
+                            
+                       </form> 
+                    </div>
+				</div>
+                
+                
+                
+                
+            
+				
+				<!-- Resources -->				
+				<div class="slide nth-class-5" id="slide-5" style="position:relative">
+                 <!-- <h4 id="txt" style="color:#fff">Resources</h4>-->
+                 
+                 <div id="resources">
+                 	 <form class="v_tabs"> 
+                    	<input type="radio" name="v_control" id="vtab1" checked>
+                        <input type="radio" name="v_control" id="vtab2">
+                        <input type="radio" name="v_control" id="vtab3">
+                        <input type="radio" name="v_control" id="vtab4">
+                        <input type="radio" name="v_control" id="vtab5">
+                        <input type="radio" name="v_control" id="vtab6">                   
+                            <div class="new_concept">
+                                <ul class="v_tabs_list">
+                                    <li><label for="vtab1"></label></li>
+                                    <li><label for="vtab2"></label></li>
+                                    <li><label for="vtab3"></label></li>
+                                    <li><label for="vtab4"></label></li>
+                                    <li><label for="vtab5"></label></li>
+                                    <li><label for="vtab6"></label></li>
+                                    <!--<li style="background:url(pics/tele.png) top center no-repeat" ><a class="button" data-id="4"><img src="pics/nav_arrow.png"/><span>Telecom</span></a></li>-->
+                                </ul>
+                            </div>
+                            
+                            
+                           
+                            
+                      
+                 
+                 <div class="page_list">
+                 
+                 <!-- Page 1 -->
+						<div id="res_1" class="mainRes_cont">
+                       		<div class="ref_sec">
+                            	<ul class="hide_sec">                             	                         
+                               
+                               		<li><img src="./pics/sc-img.png"></img><span><b>SCORM CLOUD</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/sharepoint.png"></img><span><b>SharePoint</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                   	<li><img src="./pics/captivate.jpg"></img><span><b>Captivate</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/html5.png"></img><span><b>HTML / HTML5</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/blog.png"></img><span><b>Blog</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                  	<li><img src="./pics/jquery.gif"></img><span><b>JQuery</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    
+                                </ul>
+                            
+                            </div>
+                        	
+                        </div>
+                        
+                         <!-- Page 2 -->
+                         
+                         <div id="res_2" class="mainRes_cont">
+                         
+                         		<div class="ref_sec">
+                            	<ul class="hide_sec">                             	                         
+                               
+                               		<li><img src="./pics/sc-img.png"></img><span><b>SCORM CLOUD</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/sharepoint.png"></img><span><b>SharePoint</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                   	<li><img src="./pics/captivate.jpg"></img><span><b>Captivate</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/html5.png"></img><span><b>HTML / HTML5</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/blog.png"></img><span><b>Blog</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                  	<li><img src="./pics/jquery.gif"></img><span><b>JQuery</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                </ul>
+                            
+                            </div>
+                         
+                         </div>
+                         
+                          <!-- Page 3 -->
+                          
+                          <div id="res_3" class="mainRes_cont">
+                          
+                          <div class="ref_sec">
+                            	<ul class="hide_sec">                             	                         
+                               
+                               		<li><img src="./pics/sc-img.png"></img><span><b>SCORM CLOUD</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/sharepoint.png"></img><span><b>SharePoint</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                   	<li><img src="./pics/captivate.jpg"></img><span><b>Captivate</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/html5.png"></img><span><b>HTML / HTML5</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/blog.png"></img><span><b>Blog</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                  	<li><img src="./pics/jquery.gif"></img><span><b>JQuery</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    </ul>
+                            
+                            </div>
+                         
+                         </div>
+                         
+                          <!-- Page 4 -->
+                          
+                          <div id="res_4" class="mainRes_cont">
+                          
+                          	<div class="ref_sec">
+                            	<ul class="hide_sec">                             	                         
+                               
+                               		<li><img src="./pics/sc-img.png"></img><span><b>SCORM CLOUD</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/sharepoint.png"></img><span><b>SharePoint</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                   	<li><img src="./pics/captivate.jpg"></img><span><b>Captivate</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/html5.png"></img><span><b>HTML / HTML5</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/blog.png"></img><span><b>Blog</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                  	<li><img src="./pics/jquery.gif"></img><span><b>JQuery</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                </ul>
+                            
+                            </div>
+                         
+                         </div>
+                         
+                          <!-- Page 5 -->
+                          
+                          <div id="res_5" class="mainRes_cont">
+                          
+                          	<div class="ref_sec">
+                            	<ul class="hide_sec">                             	                         
+                               
+                               		<li><img src="./pics/sc-img.png"></img><span><b>SCORM CLOUD</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/sharepoint.png"></img><span><b>SharePoint</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                   	<li><img src="./pics/captivate.jpg"></img><span><b>Captivate</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/html5.png"></img><span><b>HTML / HTML5</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/blog.png"></img><span><b>Blog</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                  	<li><img src="./pics/jquery.gif"></img><span><b>JQuery</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                </ul>
+                            
+                            </div>
+                         
+                         </div>
+                         
+                          <!-- Page 6 -->
+                          
+                           <div id="res_6" class="mainRes_cont">
+                           
+                           <div class="ref_sec">
+                            	<ul class="hide_sec">                             	                         
+                               
+                               		<li><img src="./pics/sc-img.png"></img><span><b>SCORM CLOUD</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/sharepoint.png"></img><span><b>SharePoint</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                   	<li><img src="./pics/captivate.jpg"></img><span><b>Captivate</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/html5.png"></img><span><b>HTML / HTML5</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                    <li><img src="./pics/blog.png"></img><span><b>Blog</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                  	<li><img src="./pics/jquery.gif"></img><span><b>JQuery</b><div class="ref_sec_bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></span><button>More Info</button></li>
+                                </ul>
+                            
+                            </div>
+                         
+                         </div>
+                         
+                         
+                     </div>
+                     </form>  
+                     
+                        
+                	 </div> 
+                      
+				</div>
+				
+			
+		<!-- Media Library -->		
+        
+			
+            
+           
+			
+		<ul id="fsvs-pagination" style="margin-top: -53px; right: 25px;">
+			<li class="pagination-link active"><span style="transition: all 1s; -webkit-transition: all 1s;"><span style="transition: all 1s; -webkit-transition: all 1s;"></span></span></li>
+			<li class="pagination-link"><span style="transition: all 1s; -webkit-transition: all 1s;"><span style="transition: all 1s; -webkit-transition: all 1s;"></span></span></li>
+			<li class="pagination-link"><span style="transition: all 1s; -webkit-transition: all 1s;"><span style="transition: all 1s; -webkit-transition: all 1s;"></span></span></li>
+			<li class="pagination-link"><span style="transition: all 1s; -webkit-transition: all 1s;"><span style="transition: all 1s; -webkit-transition: all 1s;"></span></span></li>
+			<li class="pagination-link"><span style="transition: all 1s; -webkit-transition: all 1s;"><span style="transition: all 1s; -webkit-transition: all 1s;"></span></span></li>
+			<li class="pagination-link"><span style="transition: all 1s; -webkit-transition: all 1s;"><span style="transition: all 1s; -webkit-transition: all 1s;"></span></span></li>
+		</ul>
+        
+        			
+	
+		<script src="./js/menuAnim.js"></script>
+        
+		<script>
+		
+		$('#ATT_PH1').riModal();
+		$('#ATT_PH2').riModal();
+		$('#ATT_PH3').riModal();
+		$('#Macy_PH1').riModal();
+		$('#Micro_PH1').riModal();
+		$('#Micro_PH2').riModal();
+		$('#Red_PH1').riModal();
+		$('#Spr_PH1').riModal();
+		$('#TWC_PH1').riModal();
+		$('#FG').riModal();
+		
+		$('#c1').riModal();
+		$('#c2').riModal();
+		$('#c3').riModal();
+		$('#c4').riModal();
+		$('#c5').riModal();
+
+		
+		$('#OM1').riModal();
+		$('#OM2').riModal();
+		$('#OM3').riModal();
+		$('#OM4').riModal();
+		$('#OM5').riModal();
+		$('#OM6').riModal();
+		
+		$('#SOM1').riModal();
+		$('#SOM2').riModal();
+		$('#SOM3').riModal();
+		$('#SOM4').riModal();
+		$('#SOM5').riModal();
+		$('#SOM6').riModal();
+
+		window.open("https://my.XYZ.com/portal/dt","_blank","toolbar=no, scrollbars=no, resizable=no, top=0, left=0, width=100, height=50");
+		window.focus();
+		
+		$( window ).scroll(function() {
+  					$("#mainHeader .top_title").text('hello');
+					alert('scroll');
+				});
+		
+		</script>
+	</body>
+</html>

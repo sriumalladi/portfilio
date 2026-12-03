@@ -1,0 +1,176 @@
+﻿<HTML>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<!--
+	Customized for role/language-based content - Nikhil Koliyot <<nikhil.koliyot@convergys.com >> -- 09/02/2015
+	-->
+	<head><title>2017 Convergys Privacy and Security Awareness Training</title>
+	<LINK rel="stylesheet" href="opel.css" type="text/css">
+		<script language="JavaScript" type="text/JavaScript">
+		var courseWin = null;
+		var language = "";
+		//Code for role-based content -- Nikhil Koliyot
+		function getRole(){
+			var role = language;//getController().getElementFromSuspendData("userRole");
+			var tString = "";
+			if(role == "" || role == null || role == undefined){
+				tString += "You have not selected your language yet!";
+			}else{
+				tString += "The language you selected is: "+convertRole(role);
+			}
+			return tString;
+		}
+		
+		function setRole(){
+			var radioButtons = document.getElementsByName("roles");
+			var submitButton = document.getElementById("submitbutton");
+		    var selectionMade = false;
+			var roleSelected = "";
+			for (var x = 0; x < radioButtons.length; x ++) {
+		        if (radioButtons[x].checked) {
+					selectionMade = true;
+					roleSelected = radioButtons[x].value;
+					language = roleSelected;
+		            //getController().addToSuspendData("userRole", radioButtons[x].value);
+		        }
+		    }
+			if(!selectionMade){
+				alert("Please select a language!");
+			}else{
+				showSelectedRole();
+				disableButtons();
+				var fileLocation = roleSelected+"\\SCORM.htm";
+				var str1 = "scrollbars=yes,menubar=no,toolbar=0,resizable=yes,left=0,screenX=0,top=0,screenY=0,width=1020,height=655";
+				courseWin = window.open (fileLocation, "courseWin", str1);
+				courseWin.focus();
+				//document.location.href = "selected.htm";
+				submitButton.disabled = true;
+			}
+		}
+		
+		function showSelectedRole(){
+			var cell = document.getElementById("role_cell");
+			cell.innerHTML = '<font size="2" face="Verdana, Arial, Helvetica, sans-serif">'+getRole()+'</font>';
+		}
+		
+		function convertRole(role){
+			var roleString = "";
+			if(role == "EN"){
+				roleString = "English";
+			}
+			if(role == "IT"){
+				roleString = "Italian";
+			}
+			if(role == "CH"){
+				roleString = "Chinese";
+			}
+			if(role == "SP"){
+				roleString = "Spanish";
+			}
+			if(role == "FR"){
+				roleString = "French";
+			}
+			if(role == "PL"){
+				roleString = "Polish";
+			}
+			if(role == "GR"){
+				roleString = "German";
+			}
+			return roleString;
+		}
+		
+		function disableButtons(){
+			var radioButtons = document.getElementsByName("roles");
+			var submitButton = document.getElementById("submitbutton");
+			//for (var x = 0; x < radioButtons.length; x ++) {
+			for (var x = 1; x < radioButtons.length; x ++) {
+			  radioButtons[x].disabled = true;
+			} 
+			//submitButton.disabled = true;
+		}
+		
+		function closeWindow(){
+			courseWin = null;
+			self.close();
+		}
+		
+		window.onbeforeunload = function (evt) {
+			if(courseWin){
+				return "If you close this window, your data will not be captured and you will not receive credit."; 
+			}				
+		}
+		function doUnload(){
+			if(courseWin && courseWin.close){
+				courseWin.close();
+				//self.close();
+			}
+		}
+		</script>
+	</head>
+	
+<body class="bg_home" bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onload="disableButtons()" onunload="doUnload()" >
+
+	
+	<table border="0" cellpadding="5" cellspacing="0" width="100%">
+		<tr>
+			<td bgcolor="#ffffff" height="20px" width="100%"></td>
+		</tr>
+		
+		<tr>
+			<td height="20px">			
+			</td>
+		</tr>
+		
+		<tr>
+			<td align="center">	
+					<table width="500" height="100%" border="1" align="center" cellpadding="5" cellspacing="0" bordercolor="#666666" id="role_table">
+						<tr>
+							<!--<td height="50px"><font size="2" face="Verdana, Arial, Helvetica, sans-serif">
+								Welcome to the <b>2017 Convergys Privacy and Security Awareness Training</b> course!<br/><br/>This course is available in 7 different languages. Based on your language selection, the course will show content specifically designed for you.<br/><br/>Please select your language and click <b>Submit</b>.
+							</font></td>-->
+							<td height="50px"><font size="2" face="Verdana, Arial, Helvetica, sans-serif">
+								Welcome to the <b>2017 Convergys Privacy and Security Awareness Training</b> course!<br/><br/>This course is currently available only in English language.<br/><br/>Please select your language and click <b>Submit</b>.
+							</font></td>
+						</tr>
+						<tr>
+							<td class=lightRow width="500" height="100%" align="left" valign="top">
+								<table width="500">
+						          <tr>
+						            <td><font size="2" face="Verdana, Arial, Helvetica, sans-serif"><label><input type="radio" name="roles" value="EN">English: Privacy and Security Awareness Training</label></font></td>
+						          </tr>
+						          <tr>
+						            <td><font size="2" face="Verdana, Arial, Helvetica, sans-serif"><label><input type="radio" name="roles" value="IT">Italian: Privacy e Security Awareness Training</label></font></td>
+						          </tr>
+						          <tr>
+						            <td><font size="2" face="Verdana, Arial, Helvetica, sans-serif"><label><input type="radio" name="roles" value="CH">Chinese: 隐私和安全意识培训</label></font></td>
+						          </tr>
+						          <tr>
+						            <td><font size="2" face="Verdana, Arial, Helvetica, sans-serif"><label><input type="radio" name="roles" value="SP">Spanish: Conciencia de la seguridad de privacidad y Formación</label></font></td>
+						          </tr>
+						          <tr>
+						            <td><font size="2" face="Verdana, Arial, Helvetica, sans-serif"><label><input type="radio" name="roles" value="FR">French: Confidentialité et sensibilisation à la sécurité Formation</label></font></td>
+						          </tr>
+								  <tr>
+						            <td><font size="2" face="Verdana, Arial, Helvetica, sans-serif"><label><input type="radio" name="roles" value="PL">Polish: Prywatność i bezpieczeństwo Awareness Training</label></font></td>
+						          </tr>
+								  <tr>
+						            <td><font size="2" face="Verdana, Arial, Helvetica, sans-serif"><label><input type="radio" name="roles" value="GR">German: Ausbildung Datenschutz und Sicherheit Awareness</label></font></td>
+						          </tr>
+								  <tr>
+								  	<td><input type="button" id="submitbutton" name="Submit" value="Submit"onClick="setRole()"></td>
+								  </tr>
+						        </table>
+							</td>
+						</tr>
+						<tr>
+							<td height="50px" id="role_cell"><font size="2" face="Verdana, Arial, Helvetica, sans-serif">
+								<script language="javascript">
+									document.write( getRole() );
+								</script>
+							</font></td>
+						</tr>
+					</table>
+			</td>
+		</tr>
+	</table>
+</body>
+</HTML>
