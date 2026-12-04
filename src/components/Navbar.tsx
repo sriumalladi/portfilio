@@ -53,7 +53,11 @@ export function Navbar({ isDark, onToggleTheme }: NavbarProps) {
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 text-white shadow-md shadow-indigo-500/25 group-hover:scale-105 transition-transform">
             <Sparkles className="w-4 h-4" />
           </span>
-          <span className="font-display text-lg font-bold tracking-tight text-slate-900 dark:text-white">
+          <span
+            className={`font-display text-lg font-bold tracking-tight transition-colors ${
+              scrolled ? 'text-slate-900 dark:text-white' : 'text-white'
+            }`}
+          >
             Srinivas<span className="text-indigo-500">.</span>Malladi
           </span>
         </a>

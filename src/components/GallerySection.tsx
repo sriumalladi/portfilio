@@ -6,7 +6,7 @@ import { LightboxModal } from './LightboxModal';
 
 type FilterCategory = 'All' | GalleryItem['category'];
 
-const FILTERS: FilterCategory[] = ['All', 'UI/UX', 'Visual Design', 'Templates'];
+const FILTERS: FilterCategory[] = ['All', 'UI/UX', 'Visual Design'];
 
 export function GallerySection() {
   const [filter, setFilter] = useState<FilterCategory>('All');

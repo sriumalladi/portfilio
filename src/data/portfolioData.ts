@@ -51,7 +51,7 @@ export interface GalleryItem {
   thumb: string;
   full: string;
   title: string;
-  category: 'UI/UX' | 'Templates' | 'Visual Design';
+  category: 'UI/UX' | 'Visual Design';
 }
 
 export interface Testimonial {
@@ -294,6 +294,26 @@ export const PROJECTS: ProjectItem[] = [
         title: 'DIOT AI — Knowledge Base Explorer',
         subtitle: 'Categorized entity markdown files, release tracking, and read-only Knowledge Base Assistant',
       },
+      {
+        full: '/img/mob.png',
+        title: 'DIOT AI — Mobile View 1',
+        subtitle: 'Responsive mobile interface',
+      },
+      {
+        full: '/img/mob1.png',
+        title: 'DIOT AI — Mobile View 2',
+        subtitle: 'Responsive mobile interface',
+      },
+      {
+        full: '/img/mob2.png',
+        title: 'DIOT AI — Mobile View 3',
+        subtitle: 'Responsive mobile interface',
+      },
+      {
+        full: '/img/mob3.png',
+        title: 'DIOT AI — Mobile View 4',
+        subtitle: 'Responsive mobile interface',
+      },
     ],
     description:
       'Agentic AI and Knowledge Graph data analytics platform for IoT-enabled asset and supply-chain operations, including smart containers, RFID asset tracking, commercial lifts, sites, and fleet operations. Contributed to a modular front end using React 19, TypeScript, Vite, and Tailwind CSS v4 with real-time SSE AI streaming, interactive D3.js Knowledge Graph visualizations, and dynamic charting.',
@@ -305,26 +325,97 @@ export const PROJECTS: ProjectItem[] = [
     id: 'finloc',
     title: 'FINLOC',
     category: 'AI-Powered Financial Platform • Freight & Trucking',
+    image: '/img/fl01.png',
+    screenshots: [
+      {
+        full: '/img/fl01.png',
+        title: 'FINLOC — Screen 1',
+        subtitle: 'AI-powered financial platform',
+      },
+      {
+        full: '/img/fl02.png',
+        title: 'FINLOC — Screen 2',
+        subtitle: 'Commercial equipment & asset management',
+      },
+      {
+        full: '/img/fl03.png',
+        title: 'FINLOC — Screen 3',
+        subtitle: 'Interactive financial dashboards',
+      },
+      {
+        full: '/img/fl04.png',
+        title: 'FINLOC — Screen 4',
+        subtitle: 'AI-driven insights & analytics',
+      },
+      {
+        full: '/img/fl05.png',
+        title: 'FINLOC — Screen 5',
+        subtitle: 'Freight & trucking financing workflows',
+      },
+      {
+        full: '/img/fl06.png',
+        title: 'FINLOC — Screen 6',
+        subtitle: 'Fleet & asset portfolio view',
+      },
+      {
+        full: '/img/fl07.png',
+        title: 'FINLOC — Screen 7',
+        subtitle: 'Financing & reporting details',
+      },
+      {
+        full: '/img/fl08.png',
+        title: 'FINLOC — Screen 8',
+        subtitle: 'Platform overview & management',
+      },
+    ],
     description:
       'AI-powered digital financial platform focused on commercial equipment, asset management, and financing for the freight and trucking sector. Developed modern application interfaces using React.js and Redux, integrating AI-driven insights and interactive financial dashboards.',
     launchUrl: 'https://ai.finloc.com',
     tags: ['React.js', 'Redux', 'AI Insights', 'Financial Dashboards'],
     featured: true,
   },
-  {
-    id: 'vhub',
-    title: 'VHUB',
-    category: 'Collaborative Logistics Marketplace',
-    description:
-      'Collaborative logistics marketplace enabling transportation companies to list, discover, and rent idle trailers to improve asset utilization. Developed marketplace interfaces using React.js and Redux, including trailer listings, search, filtering, and listing-management workflows with REST APIs and reusable UI components.',
-    launchUrl: 'https://vhubapp.com',
-    tags: ['React.js', 'Redux', 'REST APIs', 'UI Architecture'],
-    featured: true,
-  },
+  // {
+  //   id: 'vhub',
+  //   title: 'VHUB',
+  //   category: 'Collaborative Logistics Marketplace',
+  //   description:
+  //     'Collaborative logistics marketplace enabling transportation companies to list, discover, and rent idle trailers to improve asset utilization. Developed marketplace interfaces using React.js and Redux, including trailer listings, search, filtering, and listing-management workflows with REST APIs and reusable UI components.',
+  //   launchUrl: 'https://vhubapp.com',
+  //   tags: ['React.js', 'Redux', 'REST APIs', 'UI Architecture'],
+  //   featured: true,
+  // },
   {
     id: 'finpark',
     title: 'FINPARK',
     category: 'Truck-Parking & Geolocation Platform',
+    image: '/img/fp05.png',
+    screenshots: [
+      {
+        full: '/img/fp01.png',
+        title: 'FINPARK — Screen 1',
+        subtitle: 'Truck-parking & geolocation platform',
+      },
+      {
+        full: '/img/fp02.png',
+        title: 'FINPARK — Screen 2',
+        subtitle: 'Geolocation-based parking search & map view',
+      },
+      {
+        full: '/img/fp03.png',
+        title: 'FINPARK — Screen 3',
+        subtitle: 'Parking facility details & availability',
+      },
+      {
+        full: '/img/fp04.png',
+        title: 'FINPARK — Screen 4',
+        subtitle: 'Reservation & booking workflow',
+      },
+      {
+        full: '/img/fp05.png',
+        title: 'FINPARK — Screen 5',
+        subtitle: 'Account & parking management',
+      },
+    ],
     description:
       'Truck-parking platform providing access to overnight, monthly, and long-term secure parking facilities across North America. Led front-end development using React.js and Redux, integrating Google Maps, geolocation-based parking search, and reservation workflows.',
     launchUrl: 'https://app.finpark.io',
@@ -390,14 +481,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   { id: 'w16', thumb: '/img/work_16a.jpg', full: '/img/work_16.jpg', title: 'Creative Campaign Layout', category: 'Visual Design' },
   { id: 'w17', thumb: '/img/work_17a.jpg', full: '/img/work_17.jpg', title: 'Editorial Visual System', category: 'Visual Design' },
   { id: 'w18', thumb: '/img/work_18a.jpg', full: '/img/work_18.jpg', title: 'Multimedia Presentation UI', category: 'Visual Design' },
-  { id: 't1', thumb: '/img/template-1a.jpg', full: '/img/template-1.jpg', title: 'Web Template 01', category: 'Templates' },
-  { id: 't2', thumb: '/img/template-2a.jpg', full: '/img/template-2.jpg', title: 'Web Template 02', category: 'Templates' },
-  { id: 't3', thumb: '/img/template-3a.jpg', full: '/img/template-3.jpg', title: 'Web Template 03', category: 'Templates' },
-  { id: 't4', thumb: '/img/template-4a.jpg', full: '/img/template-4.jpg', title: 'Web Template 04', category: 'Templates' },
-  { id: 't5', thumb: '/img/template-5a.jpg', full: '/img/template-5.jpg', title: 'Web Template 05', category: 'Templates' },
-  { id: 't6', thumb: '/img/template-6a.jpg', full: '/img/template-6.jpg', title: 'Web Template 06', category: 'Templates' },
-  { id: 't8', thumb: '/img/template-8a.jpg', full: '/img/template-8.jpg', title: 'Web Template 08', category: 'Templates' },
-  { id: 't9', thumb: '/img/template-9a.jpg', full: '/img/template-9.jpg', title: 'Web Template 09', category: 'Templates' },
 ];
 
 export const TESTIMONIALS: Testimonial[] = [

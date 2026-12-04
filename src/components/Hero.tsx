@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, ChevronLeft, ChevronRight, Layers, Sparkles, MonitorSmartphone } from 'lucide-react';
+import { ArrowRight, ChevronLeft, ChevronRight, ChevronDown, Layers, Sparkles, MonitorSmartphone } from 'lucide-react';
 import { HERO_SLIDES } from '../data/portfolioData';
 
 export function Hero() {
@@ -21,7 +21,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-[92vh] flex items-center pt-24 pb-16 overflow-hidden bg-slate-950 text-white"
+      className="relative min-h-screen flex items-center pt-24 pb-20 overflow-hidden bg-slate-950 text-white"
     >
       {/* Background image crossfade */}
       <AnimatePresence mode="wait">
@@ -172,6 +172,15 @@ export function Hero() {
           </div>
         </div>
       </div>
+
+      {/* Scroll-down indicator */}
+      <a
+        href="#about"
+        aria-label="Scroll down to About section"
+        className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 inline-flex items-center justify-center w-9 h-9 rounded-full border border-white/15 bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white transition-colors animate-bounce"
+      >
+        <ChevronDown className="w-4 h-4" />
+      </a>
     </section>
   );
 }
